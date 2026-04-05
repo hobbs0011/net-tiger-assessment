@@ -6,7 +6,8 @@
   'use strict';
 
   const CONFIG = {
-    apiBase: 'https://net-obi-api.naturalenglishtraining.com',
+    // Prefer the deployed Worker for API calls; fallback to same-origin /api
+    apiBase: (typeof WORKER_API_BASE !== 'undefined' && WORKER_API_BASE) ? WORKER_API_BASE : 'https://net-pet-ai.mrmichaelhobbs1234.workers.dev',
     levels: ['mouse', 'cat', 'wolf', 'tiger'],
     levelEmoji: { mouse: '🐭', cat: '🐱', wolf: '🐺', tiger: '🐯' },
     levelColors: { mouse: '#93c5fd', cat: '#86efac', wolf: '#fbbf24', tiger: '#f87171' },
