@@ -350,6 +350,74 @@ function setSubmissionReference(reference) {
   panel.style.display = 'block';
 }
 
+const NET_PET_AI_URL = 'https://net-pet-ai.mrmichaelhobbs1234.workers.dev';
+let submissionReference = '';
+
+async function submitToNetPetAI() {
+  const name = document.getElementById('fullName')?.value || 'student';
+  const age = document.getElementById('age')?.value || '';
+  const school = document.getElementById('school')?.value || '';
+  const engHistory = document.getElementById('engHistory')?.value || '';
+  const hobbies = [...document.querySelectorAll('input[name="hobby"]:checked')].map((c) => c.value);
+  const challenges = [...document.querySelectorAll('input[name="challenge"]:checked')].map((c) => c.value);
+  const whyEnglish = document.getElementById('whyEnglish')?.value || '';
+  const engUse = document.getElementById('engUse')?.value || '';
+  
+  const studentId = `student-${Date.now()}-${Math.random().toString(36).slice(2,8)}`;
+  
+  const data = {
+    studentId: studentId,
+    fullName: name,
+    age: age,
+    school: school,
+    englishLevel: engHistory,
+    currentCity: '',
+    assessment: {
+      learningDuration: engHistory,
+      practiceFrequency: 'weekly',
+      selfRating: 5,
+      biggestChallenge: challenges[0] || 'speaking_confidence',
+      goals: hobbies,
+      pastClasses: []
+    },
+    createdAt: new Date().toISOString()
+  };
+  
+  // Generate submission reference
+  const today = new Date().toISOString().slice(0, 10);
+  const safeName = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  submissionReference = `${safeName}-${today}`;
+  
+  try {
+    showToast('Creating your profile...');
+    
+    const response = await fetch(`${NET_PET_AI_URL}/api/onboarding/assess`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    
+    const result = await response.json();
+    
+    if (response.ok) {
+      localStorage.setItem('netPetStudentId', studentId);
+      localStorage.setItem('netPetProfile', JSON.stringify(result.profile));
+      
+      showToast('Profile created! Going to chat with Obi...');
+      
+      // Redirect to NET-PET-AI chat
+      window.location.href = `${NET_PET_AI_URL}/?studentId=${studentId}&name=${encodeURIComponent(name)}&tier=${result.assessmentResult?.tier || 'mouse'}&ref=${submissionReference}`;
+    } else {
+      showToast('Profile created! Starting chat...');
+      // Fallback - go to chat anyway
+      window.location.href = `${NET_PET_AI_URL}/?studentId=${studentId}&name=${encodeURIComponent(name)}&ref=${submissionReference}`;
+    }
+  } catch (err) {
+    console.error('API error:', err);
+    showToast('Error: ' + err.message);
+  }
+}
+
 async function downloadResults() {
   const name = document.getElementById('fullName')?.value || 'student';
   const recordingManifest = Object.entries(recordings).map(([key, blob]) => ({
@@ -406,7 +474,7 @@ async function downloadResults() {
 
   const hash = await computeSubmissionHash(data);
   const stamp = new Date().toISOString().slice(0, 10).replace(/-/g, '');
-  const submissionReference = `NET-${stamp}-${hash.slice(0, 12).toUpperCase()}`;
+  submissionReference = `NET-${stamp}-${hash.slice(0, 12).toUpperCase()}`;
   data.submissionReference = submissionReference;
   data.integrity = {
     algorithm: window.crypto && window.crypto.subtle ? 'SHA-256' : 'FNV-1A-32',
@@ -426,7 +494,10 @@ async function downloadResults() {
 
 function wireAssessmentButtons() {
   document.getElementById('requestMicBtn')?.addEventListener('click', requestMic);
-  document.getElementById('downloadResultsBtn')?.addEventListener('click', downloadResults);
+  document.getElementById('downloadResultsBtn')?.addEventListener('click', async () => {
+    // Auto-submit to NET-PET-AI instead of downloading
+    await submitToNetPetAI();
+  });
 }
 
 function initAssessmentPage() {
