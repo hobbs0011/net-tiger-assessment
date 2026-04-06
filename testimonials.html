@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Stories — Natural English Training</title>
+  <meta name="description" content="Real transformations from real students. Mouse to Tiger — see the journey.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦁</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --void: #0f0f1a; --void-light: #1a1a2e; --void-lighter: #242440;
+      --purple: #a855f7; --purple-glow: rgba(168,85,247,0.3); --purple-dim: rgba(168,85,247,0.15);
+      --gold: #f59e0b; --gold-glow: rgba(245,158,11,0.3);
+      --white: #f0f0f5; --gray: #9ca3af;
+      --font-display: 'Orbitron', sans-serif;
+      --font-sub: 'Rajdhani', sans-serif;
+      --font-body: 'Inter', sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); background: var(--void); color: var(--white); overflow-x: hidden; line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+
+    /* Stars background */
+    .stars {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0;
+      background:
+        radial-gradient(1px 1px at 10% 20%, rgba(168,85,247,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 50% 10%, rgba(168,85,247,0.3) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 15% 85%, rgba(240,240,245,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 65% 25%, rgba(240,240,245,0.25) 0%, transparent 100%),
+        radial-gradient(1px 1px at 85% 65%, rgba(240,240,245,0.2) 0%, transparent 100%);
+    }
+
+    nav {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 100;
+      padding: 1rem 2rem; background: rgba(15,15,26,0.9); backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--purple-dim);
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .nav-logo { font-family: var(--font-display); font-size: 1.4rem; font-weight: 900; background: linear-gradient(135deg, var(--purple), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { font-family: var(--font-sub); font-weight: 600; color: var(--gray); transition: color 0.3s; }
+    .nav-links a:hover { color: var(--gold); }
+
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; position: relative; z-index: 1; }
+    
+    .page-header {
+      padding: 8rem 0 4rem;
+      text-align: center;
+    }
+    .page-header h1 {
+      font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 900;
+      background: linear-gradient(135deg, var(--white), var(--purple));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+      margin-bottom: 1rem;
+    }
+    .page-header p { font-size: 1.2rem; color: var(--gray); max-width: 600px; margin: 0 auto; }
+
+    /* Story Cards */
+    .stories-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;
+      padding: 2rem 0 6rem;
+    }
+
+    .story-card {
+      background: var(--void-light); border: 1px solid var(--purple-dim); border-radius: 16px; padding: 2rem;
+      transition: all 0.3s; overflow: hidden; position: relative;
+    }
+    .story-card::before {
+      content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px;
+      background: linear-gradient(90deg, var(--purple), var(--gold));
+    }
+    .story-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(168,85,247,0.2); }
+
+    .story-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-family: var(--font-sub); font-weight: 600; font-size: 0.85rem;
+      color: var(--gold); margin-bottom: 1rem;
+    }
+    .story-tier { letter-spacing: 0.1em; }
+
+    .story-card h3 { font-family: var(--font-sub); font-size: 1.4rem; font-weight: 700; margin-bottom: 0.75rem; }
+    .story-quote {
+      font-size: 1.05rem; color: var(--white); line-height: 1.7;
+      border-left: 3px solid var(--purple); padding-left: 1rem; margin: 1.5rem 0;
+      font-style: italic;
+    }
+    .story-author { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; }
+    .story-avatar {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--purple), var(--gold));
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-weight: 900; font-size: 1.2rem;
+    }
+    .story-info h4 { font-family: var(--font-sub); font-weight: 600; }
+    .story-info span { font-size: 0.9rem; color: var(--gray); }
+
+    /* Progress Arc */
+    .story-progress {
+      display: flex; align-items: center; gap: 0.5rem; margin-top: 1rem;
+    }
+    .progress-label { font-size: 0.8rem; color: var(--gray); font-family: var(--font-sub); }
+    .progress-arrow { color: var(--gold); }
+
+    /* Footer */
+    footer {
+      padding: 3rem 2rem; border-top: 1px solid var(--void-lighter); text-align: center;
+    }
+    footer p { color: var(--gray); font-size: 0.9rem; }
+    footer a { color: var(--purple); }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .stories-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+  
+  <nav>
+    <a href="index.html" class="nav-logo">NET.</a>
+    <ul class="nav-links">
+      <li><a href="index.html#method">Method</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="index.html#pricing">Pricing</a></li>
+      <li><a href="assessment.html">Assessment</a></li>
+    </ul>
+    <a href="https://net-pet-ai.mrmichaelhobbs1234.workers.dev" style="font-family: var(--font-sub); font-weight: 600; color: var(--gold);">Login →</a>
+  </nav>
+
+  <main class="container">
+    <section class="page-header">
+      <h1>Student Stories</h1>
+      <p>Every Tiger starts as a Mouse. These are real transformations from real students in Ho Chi Minh City.</p>
+    </section>
+
+    <section class="stories-grid">
+      <!-- Story 1: The Terrified Mother -->
+      <article class="story-card">
+        <div class="story-badge">
+          <span>🐭</span>→<span>🐱</span>
+          <span class="story-tier">MOUSE → CAT</span>
+        </div>
+        <h3>The Terrified Mother</h3>
+        <p class="story-quote">"My name is Mai. I have two children. I like cooking." — Unprompted. Voice steady. 60 minutes.</p>
+        <p>Hands shaking during registration. First English class ever. Enrolled after her daughter started. Could barely say her name. By session end, spoke complete sentences without prompts.</p>
+        <div class="story-progress">
+          <span class="progress-label">Transformation:</span>
+          <span class="progress-arrow">🐭→🐱</span>
+          <span class="progress-label">Session 1</span>
+        </div>
+        <div class="story-author">
+          <div class="story-avatar">M</div>
+          <div class="story-info">
+            <h4>Mai</h4>
+            <span>Mother, Ho Chi Minh City</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Story 2: The Phone Addict -->
+      <article class="story-card">
+        <div class="story-badge">
+          <span>🐭</span>→<span>🐱</span>
+          <span class="story-tier">MOUSE → CAT</span>
+        </div>
+        <h3>The Phone Addict</h3>
+        <p class="story-quote">"Spoke for 4 consecutive minutes explaining the TikTok algorithm — in English. First voluntary sentence of the entire enrollment."</p>
+        <p>16 years old. Parent-forced enrollment. Slouching, no eye contact. "This is boring" at minute 7. Pivot moment: "You're the teacher. Explain TikTok to me like I'm 50."</p>
+        <div class="story-progress">
+          <span class="progress-label">Transformation:</span>
+          <span class="progress-arrow">🐭→🐱</span>
+          <span class="progress-label">Session 1</span>
+        </div>
+        <div class="story-author">
+          <div class="story-avatar">T</div>
+          <div class="story-info">
+            <h4>Teen Student</h4>
+            <span>Student, District 2</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Story 3: The Corporate Climber -->
+      <article class="story-card">
+        <div class="story-badge">
+          <span>🐱</span>→<span>🐯</span>
+          <span class="story-tier">CAT → TIGER</span>
+        </div>
+        <h3>The Corporate Climber</h3>
+        <p class="story-quote">"Completed a 90-second mock interview answer. Unprompted. Volume: conversational. First time she laughed mid-answer."</p>
+        <p>Junior accountant, 22. Whispered when unsure. Froze completely on "What is your greatest weakness?" Confidence: 3/10 → 6/10 in one session.</p>
+        <div class="story-progress">
+          <span class="progress-label">Transformation:</span>
+          <span class="progress-arrow">🐱→🐯</span>
+          <span class="progress-label">Multiple sessions</span>
+        </div>
+        <div class="story-author">
+          <div class="story-avatar">C</div>
+          <div class="story-info">
+            <h4>Corporate Learner</h4>
+            <span>Accountant, Binh Thanh</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Story 4: The Negotiator -->
+      <article class="story-card">
+        <div class="story-badge">
+          <span>🐯</span>
+          <span class="story-tier">TIGER</span>
+        </div>
+        <h3>The Negotiator</h3>
+        <p class="story-quote">"Completed a 5-minute negotiation simulation with zero vocabulary prompts. First correct use of 'walk away position' in context."</p>
+        <p>Sales manager, 28. Tiger level. Confident but had vocabulary gaps under pressure. Defaulted to Vietnamese fillers in high-stakes moments.</p>
+        <div class="story-progress">
+          <span class="progress-label">Current:</span>
+          <span class="progress-arrow">🐯 TIGER</span>
+          <span class="progress-label">Enterprise track</span>
+        </div>
+        <div class="story-author">
+          <div class="story-avatar">N</div>
+          <div class="story-info">
+            <h4>Sales Manager</h4>
+            <span>Corporate, District 7</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section style="text-align: center; padding: 4rem 0;">
+      <h2 style="font-family: var(--font-display); font-size: 1.8rem; margin-bottom: 1rem;">Ready to start your journey?</h2>
+      <p style="color: var(--gray); margin-bottom: 2rem;">Join the waitlist for a free evaluation.</p>
+      <a href="assessment.html" style="display: inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, var(--purple), var(--gold)); color: var(--void); font-family: var(--font-sub); font-weight: 700; font-size: 1.1rem; border-radius: 8px;">Take Assessment →</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 <a href="index.html">Natural English Training</a>. Built with intention in Ho Chi Minh City.</p>
+  </footer>
+</body>
+</html>
