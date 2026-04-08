@@ -1,1937 +1,618 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Natural English Training — Speak English Like You Mean It</title>
-  <meta name="description" content="You're already a Tiger in Vietnamese. We help you find that same voice in English. AI-powered English training built specifically for Vietnamese speakers by a native English teacher in Ho Chi Minh City.">
-  <meta name="keywords" content="learn english vietnam, english training ho chi minh city, AI english vietnamese speakers, english conversation practice, OBI english, hoc tieng anh, luyen noi tieng anh, natural english training">
-  <meta name="author" content="Natural English Training">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://www.naturalenglishtraining.com">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Natural English Training — Speak English Like You Mean It">
-  <meta property="og:description" content="You're already a Tiger in Vietnamese. We help you find that same voice in English. Built for Vietnamese speakers in Ho Chi Minh City.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://www.naturalenglishtraining.com">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:site_name" content="Natural English Training">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Natural English Training — Speak English Like You Mean It">
-  <meta name="twitter:description" content="AI-powered English training built specifically for Vietnamese speakers. Real conversations. Real confidence. Real results.">
-
-  <!-- Theme -->
   <meta name="theme-color" content="#0f0f1a">
-  <meta name="color-scheme" content="dark">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐯</text></svg>">
-
-  <!-- Fonts -->
+  <meta name="description" content="The Tiger Assessment by Natural English Training — a premium bilingual English diagnostic for Vietnamese learners. 42 Jolly Phonics sounds, reading, writing, and speaking. Human-reviewed within 24 hours.">
+  <title>The Tiger Assessment | Natural English Training</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-  <!-- JSON-LD Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "name": "Natural English Training",
-    "url": "https://www.naturalenglishtraining.com",
-    "description": "AI-powered English training built specifically for Vietnamese speakers. Founded by a native English teacher in Ho Chi Minh City with hundreds of hours of live classroom experience.",
-    "areaServed": "Vietnam",
-    "founder": {
-      "@type": "Person",
-      "name": "Michael Hobbs",
-      "jobTitle": "English Teacher & Founder"
-    },
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Ho Chi Minh City",
-      "addressCountry": "VN"
-    },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "email": "hobbs@naturalenglishtraining.com",
-      "contactType": "customer service"
-    }
-  }
-  </script>
-
-  <!-- OBI Widget Styles -->
-  <link rel="stylesheet" href="/css/obi-widget.css">
-
-  <script>
-    // Make the deployed Worker API base available to page scripts.
-    window.WORKER_API_BASE = window.WORKER_API_BASE || 'https://net-pet-ai.mrmichaelhobbs1234.workers.dev';
-  </script>
-
-  <style>
-    /* ============================================
-       RESET & CUSTOM PROPERTIES
-       100-point GitHub-inspired redesign
-       Gospel 444 aesthetic: void, purple, gold
-       ============================================ */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      /* Core palette — Gospel 444 */
-      --void: #0d1117;
-      --void-light: #161b22;
-      --void-lighter: #21262d;
-      --void-border: #30363d;
-
-      --purple: #a855f7;
-      --purple-light: #c084fc;
-      --purple-dim: rgba(168,85,247,0.15);
-      --purple-glow: rgba(168,85,247,0.4);
-
-      --gold: #f59e0b;
-      --gold-light: #fbbf24;
-      --gold-dim: rgba(245,158,11,0.12);
-      --gold-glow: rgba(245,158,11,0.4);
-
-      --white: #f0f6fc;
-      --gray-100: #c9d1d9;
-      --gray-200: #8b949e;
-      --gray-300: #6e7681;
-      --gray-400: #484f58;
-
-      --success: #3fb950;
-      --danger: #f85149;
-
-      /* Typography */
-      --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-
-      /* Spacing */
-      --space-xs: 0.25rem;
-      --space-sm: 0.5rem;
-      --space-md: 1rem;
-      --space-lg: 1.5rem;
-      --space-xl: 2rem;
-      --space-2xl: 3rem;
-      --space-3xl: 4rem;
-      --space-4xl: 6rem;
-      --space-5xl: 8rem;
-
-      /* Transitions */
-      --ease: cubic-bezier(0.16, 1, 0.3, 1);
-      --duration: 0.3s;
-
-      /* Borders */
-      --radius-sm: 6px;
-      --radius-md: 12px;
-      --radius-lg: 16px;
-      --radius-xl: 24px;
-      --radius-full: 9999px;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: var(--font);
-      background: var(--void);
-      color: var(--gray-100);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      overflow-x: hidden;
-    }
-
-    /* Skip link — accessibility */
-    .skip-link {
-      position: absolute; left: -9999px; top: auto;
-      width: 1px; height: 1px; overflow: hidden;
-      z-index: 10000;
-      padding: 1rem 2rem;
-      background: var(--gold);
-      color: var(--void);
-      font-weight: 700;
-      text-decoration: none;
-      border-radius: var(--radius-md);
-    }
-    .skip-link:focus {
-      position: fixed; left: 1rem; top: 1rem;
-      width: auto; height: auto;
-    }
-
-    /* ============================================
-       BACKGROUND EFFECTS
-       ============================================ */
-    .bg-glow {
-      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
-      pointer-events: none; z-index: 0;
-      background:
-        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(168,85,247,0.15), transparent),
-        radial-gradient(ellipse 60% 40% at 100% 0%, rgba(245,158,11,0.08), transparent);
-    }
-
-    /* ============================================
-       NAVIGATION
-       ============================================ */
-    .nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-      padding: 1rem 0;
-      background: rgba(13,17,23,0.8);
-      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid transparent;
-      transition: border-color var(--duration), background var(--duration);
-    }
-    .nav.scrolled {
-      border-bottom-color: var(--void-border);
-      background: rgba(13,17,23,0.95);
-    }
-    .nav-inner {
-      max-width: 1280px; margin: 0 auto;
-      padding: 0 var(--space-xl);
-      display: flex; justify-content: space-between; align-items: center;
-    }
-    .nav-logo {
-      font-size: 1.25rem; font-weight: 800;
-      text-decoration: none;
-      background: linear-gradient(135deg, var(--purple), var(--gold));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-      transition: opacity var(--duration);
-    }
-    .nav-logo:hover { opacity: 0.8; }
-
-    .nav-links {
-      display: flex; gap: var(--space-xl); align-items: center;
-      list-style: none;
-    }
-    .nav-links a {
-      font-size: 0.875rem; font-weight: 500;
-      color: var(--gray-200); text-decoration: none;
-      transition: color var(--duration);
-      position: relative;
-    }
-    .nav-links a:hover { color: var(--white); }
-    .nav-links a::after {
-      content: ''; position: absolute; bottom: -4px; left: 0;
-      width: 0; height: 2px;
-      background: linear-gradient(90deg, var(--purple), var(--gold));
-      transition: width var(--duration) var(--ease);
-    }
-    .nav-links a:hover::after { width: 100%; }
-
-    .nav-cta {
-      font-size: 0.875rem; font-weight: 600;
-      padding: 0.5rem 1.25rem;
-      background: var(--purple);
-      color: var(--white);
-      border: none; border-radius: var(--radius-sm);
-      cursor: pointer; text-decoration: none;
-      transition: all var(--duration);
-    }
-    .nav-cta:hover {
-      background: var(--purple-light);
-      box-shadow: 0 0 20px var(--purple-glow);
-    }
-
-    .nav-mobile-toggle {
-      display: none;
-      background: none; border: none;
-      color: var(--white); cursor: pointer;
-      padding: 0.5rem;
-      font-size: 1.5rem;
-      line-height: 1;
-    }
-
-    /* Mobile nav overlay */
-    .nav-mobile {
-      display: none;
-      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
-      background: rgba(13,17,23,0.98);
-      backdrop-filter: blur(20px);
-      z-index: 999;
-      flex-direction: column;
-      align-items: center; justify-content: center;
-      gap: var(--space-xl);
-      opacity: 0;
-      transition: opacity var(--duration);
-    }
-    .nav-mobile.active {
-      display: flex;
-      opacity: 1;
-    }
-    .nav-mobile a {
-      font-size: 1.5rem; font-weight: 600;
-      color: var(--gray-100);
-      text-decoration: none;
-      transition: color var(--duration);
-    }
-    .nav-mobile a:hover { color: var(--gold); }
-    .nav-mobile-close {
-      position: absolute; top: 1.25rem; right: 1.5rem;
-      background: none; border: none;
-      color: var(--gray-200); font-size: 2rem;
-      cursor: pointer;
-    }
-
-    /* ============================================
-       LAYOUT
-       ============================================ */
-    .container {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 var(--space-xl);
-    }
-    .container-narrow { max-width: 900px; margin: 0 auto; padding: 0 var(--space-xl); }
-
-    main { position: relative; z-index: 1; }
-
-    /* ============================================
-       HERO SECTION
-       ============================================ */
-    .hero {
-      position: relative;
-      min-height: 100vh;
-      display: flex; align-items: center;
-      padding: 8rem 0 6rem;
-      overflow: hidden;
-    }
-
-    /* Animated gradient mesh */
-    .hero-bg {
-      position: absolute; inset: 0; z-index: 0;
-      overflow: hidden;
-    }
-    .hero-bg::before {
-      content: '';
-      position: absolute;
-      width: 150%; height: 150%;
-      top: -25%; left: -25%;
-      background:
-        radial-gradient(ellipse at 20% 50%, rgba(168,85,247,0.2), transparent 50%),
-        radial-gradient(ellipse at 80% 20%, rgba(245,158,11,0.12), transparent 50%),
-        radial-gradient(ellipse at 40% 80%, rgba(168,85,247,0.1), transparent 50%);
-      animation: hero-glow 15s ease-in-out infinite alternate;
-    }
-    @keyframes hero-glow {
-      0% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(-3%, 2%) scale(1.05); }
-      100% { transform: translate(2%, -1%) scale(1); }
-    }
-
-    /* Grid lines (GitHub-style) */
-    .hero-grid {
-      position: absolute; inset: 0; z-index: 0;
-      background-image:
-        linear-gradient(rgba(168,85,247,0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(168,85,247,0.03) 1px, transparent 1px);
-      background-size: 60px 60px;
-      mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-      -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-    }
-
-    .hero-content {
-      position: relative; z-index: 1;
-      text-align: center;
-      max-width: 960px;
-      margin: 0 auto;
-    }
-
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 0.4rem 1rem;
-      border: 1px solid var(--void-border);
-      border-radius: var(--radius-full);
-      font-size: 0.8rem; font-weight: 500;
-      color: var(--gray-200);
-      margin-bottom: var(--space-xl);
-      background: rgba(22,27,34,0.8);
-      animation: fade-up 0.8s var(--ease) both;
-    }
-    .hero-badge .badge-dot {
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--success);
-      animation: pulse-dot 2s infinite;
-    }
-    @keyframes pulse-dot {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.4; }
-    }
-
-    .hero h1 {
-      font-size: clamp(2.75rem, 7vw, 5rem);
-      font-weight: 900;
-      line-height: 1.05;
-      letter-spacing: -0.03em;
-      margin-bottom: var(--space-lg);
-      animation: fade-up 0.8s var(--ease) 0.1s both;
-    }
-    .hero h1 .highlight {
-      background: linear-gradient(135deg, var(--purple-light), var(--gold-light));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-    }
-
-    .hero-sub {
-      font-size: clamp(1.05rem, 2vw, 1.3rem);
-      color: var(--gray-200);
-      max-width: 640px;
-      margin: 0 auto var(--space-2xl);
-      line-height: 1.7;
-      animation: fade-up 0.8s var(--ease) 0.2s both;
-    }
-
-    .hero-cta {
-      display: flex; gap: var(--space-md);
-      justify-content: center; flex-wrap: wrap;
-      margin-bottom: var(--space-3xl);
-      animation: fade-up 0.8s var(--ease) 0.3s both;
-    }
-
-    .hero-quote {
-      font-style: italic;
-      color: var(--gray-300);
-      font-size: 0.9rem;
-      max-width: 520px;
-      margin: 0 auto;
-      padding-top: var(--space-2xl);
-      border-top: 1px solid var(--void-border);
-      animation: fade-up 0.8s var(--ease) 0.5s both;
-    }
-
-    /* Scroll indicator */
-    .scroll-indicator {
-      position: absolute; bottom: 2rem;
-      left: 50%; transform: translateX(-50%);
-      animation: scroll-bounce 2s infinite, fade-up 0.8s var(--ease) 0.6s both;
-    }
-    .scroll-indicator span {
-      display: block; width: 24px; height: 40px;
-      border: 2px solid var(--gray-400);
-      border-radius: 12px;
-      position: relative;
-    }
-    .scroll-indicator span::after {
-      content: '';
-      position: absolute; top: 6px; left: 50%;
-      width: 4px; height: 8px;
-      background: var(--purple);
-      border-radius: 2px;
-      transform: translateX(-50%);
-      animation: scroll-dot 2s infinite;
-    }
-    @keyframes scroll-bounce {
-      0%, 100% { transform: translateX(-50%) translateY(0); }
-      50% { transform: translateX(-50%) translateY(8px); }
-    }
-    @keyframes scroll-dot {
-      0% { opacity: 1; top: 6px; }
-      100% { opacity: 0; top: 20px; }
-    }
-
-    /* ============================================
-       BUTTONS
-       ============================================ */
-    .btn {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      padding: 0.85rem 1.75rem;
-      border-radius: var(--radius-md);
-      font-family: var(--font);
-      font-size: 1rem; font-weight: 600;
-      text-decoration: none;
-      cursor: pointer; border: none;
-      transition: all var(--duration) var(--ease);
-    }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--purple), #9333ea);
-      color: var(--white);
-      box-shadow: 0 0 0 0 transparent, 0 4px 20px rgba(168,85,247,0.3);
-    }
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 30px var(--purple-glow), 0 8px 30px rgba(168,85,247,0.4);
-    }
-    .btn-secondary {
-      background: transparent;
-      color: var(--gray-100);
-      border: 1px solid var(--void-border);
-    }
-    .btn-secondary:hover {
-      border-color: var(--gray-400);
-      background: var(--void-light);
-      transform: translateY(-2px);
-    }
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold), var(--gold-light));
-      color: var(--void);
-      box-shadow: 0 4px 20px rgba(245,158,11,0.3);
-    }
-    .btn-gold:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 0 30px var(--gold-glow), 0 8px 30px rgba(245,158,11,0.4);
-    }
-    .btn-lg {
-      padding: 1rem 2.5rem;
-      font-size: 1.1rem;
-    }
-
-    /* ============================================
-       SECTION UTILITIES
-       ============================================ */
-    .section {
-      padding: var(--space-5xl) 0;
-      position: relative;
-    }
-    .section-alt {
-      background: var(--void-light);
-    }
-    .section-header {
-      text-align: center;
-      margin-bottom: var(--space-4xl);
-    }
-    .section-label {
-      display: inline-flex; align-items: center; gap: 0.5rem;
-      font-size: 0.8rem; font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--purple);
-      margin-bottom: var(--space-md);
-    }
-    .section-label::before,
-    .section-label::after {
-      content: ''; width: 24px; height: 1px;
-      background: linear-gradient(90deg, transparent, var(--purple));
-    }
-    .section-label::after {
-      background: linear-gradient(90deg, var(--purple), transparent);
-    }
-    .section-title {
-      font-size: clamp(2rem, 4.5vw, 3.25rem);
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      margin-bottom: var(--space-md);
-      color: var(--white);
-    }
-    .section-subtitle {
-      font-size: 1.1rem;
-      color: var(--gray-200);
-      max-width: 640px;
-      margin: 0 auto;
-      line-height: 1.7;
-    }
-
-    .gradient-text {
-      background: linear-gradient(135deg, var(--purple-light), var(--gold));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
-    }
-
-    /* Gradient dividers */
-    .divider {
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--void-border), transparent);
-      border: none;
-      max-width: 1280px;
-      margin: 0 auto;
-    }
-
-    /* ============================================
-       SCROLL ANIMATIONS
-       ============================================ */
-    @keyframes fade-up {
-      from { opacity: 0; transform: translateY(24px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .reveal {
-      opacity: 0;
-      transform: translateY(32px);
-      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .reveal-delay-1 { transition-delay: 0.1s; }
-    .reveal-delay-2 { transition-delay: 0.2s; }
-    .reveal-delay-3 { transition-delay: 0.3s; }
-    .reveal-delay-4 { transition-delay: 0.4s; }
-    .reveal-delay-5 { transition-delay: 0.5s; }
-
-    /* ============================================
-       PROBLEM SECTION
-       ============================================ */
-    .problem-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: var(--space-lg);
-    }
-    .problem-card {
-      padding: var(--space-xl);
-      border-radius: var(--radius-lg);
-      background: rgba(248,81,73,0.04);
-      border: 1px solid rgba(248,81,73,0.15);
-      border-left: 3px solid var(--danger);
-      transition: all var(--duration);
-    }
-    .problem-card:hover {
-      border-color: rgba(248,81,73,0.3);
-      transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(248,81,73,0.06);
-    }
-    .problem-card h4 {
-      font-size: 1rem; font-weight: 700;
-      color: var(--danger);
-      margin-bottom: var(--space-sm);
-    }
-    .problem-card p {
-      color: var(--gray-200);
-      font-size: 0.9rem;
-      line-height: 1.65;
-    }
-
-    /* ============================================
-       METHOD / PILLARS
-       ============================================ */
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: var(--space-lg);
-    }
-    .pillar-card {
-      padding: var(--space-2xl);
-      border-radius: var(--radius-lg);
-      background: var(--void-light);
-      border: 1px solid var(--void-border);
-      transition: all var(--duration) var(--ease);
-      position: relative;
-      overflow: hidden;
-    }
-    .pillar-card::before {
-      content: '';
-      position: absolute; top: 0; left: 0; right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, var(--purple), var(--gold));
-      opacity: 0;
-      transition: opacity var(--duration);
-    }
-    .pillar-card:hover {
-      border-color: var(--purple-dim);
-      transform: translateY(-4px);
-      box-shadow: 0 16px 48px rgba(0,0,0,0.3);
-    }
-    .pillar-card:hover::before { opacity: 1; }
-
-    .pillar-number {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 40px; height: 40px;
-      border-radius: var(--radius-md);
-      background: var(--purple-dim);
-      color: var(--purple);
-      font-weight: 800; font-size: 1rem;
-      margin-bottom: var(--space-lg);
-    }
-    .pillar-card h3 {
-      font-size: 1.25rem; font-weight: 700;
-      color: var(--white);
-      margin-bottom: var(--space-sm);
-    }
-    .pillar-card p {
-      color: var(--gray-200);
-      font-size: 0.95rem;
-      line-height: 1.65;
-    }
-    .pillar-proof {
-      margin-top: var(--space-lg);
-      padding-top: var(--space-md);
-      border-top: 1px solid var(--void-border);
-      font-size: 0.85rem;
-      color: var(--gray-300);
-      font-style: italic;
-    }
-    .pillar-proof strong {
-      color: var(--success);
-      font-style: normal;
-    }
-
-    /* ============================================
-       STORIES / TESTIMONIALS
-       ============================================ */
-    .stories-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: var(--space-lg);
-    }
-    .story-card {
-      padding: var(--space-2xl);
-      border-radius: var(--radius-lg);
-      background: var(--void-lighter);
-      border: 1px solid var(--void-border);
-      transition: all var(--duration) var(--ease);
-    }
-    .story-card:hover {
-      border-color: var(--gold-dim);
-      transform: translateY(-3px);
-      box-shadow: 0 12px 40px rgba(0,0,0,0.2);
-    }
-    .story-tag {
-      display: inline-block;
-      padding: 0.2rem 0.75rem;
-      border-radius: var(--radius-full);
-      font-size: 0.75rem; font-weight: 600;
-      margin-bottom: var(--space-md);
-    }
-    .tag-mouse { background: rgba(248,81,73,0.15); color: #fca5a5; }
-    .tag-tiger { background: rgba(245,158,11,0.15); color: var(--gold-light); }
-    .story-card h4 {
-      font-size: 1.1rem; font-weight: 700;
-      color: var(--white);
-      margin-bottom: var(--space-sm);
-    }
-    .story-before {
-      color: var(--gray-200);
-      font-size: 0.9rem;
-      line-height: 1.65;
-      margin-bottom: var(--space-sm);
-    }
-    .story-after {
-      color: var(--gold);
-      font-size: 0.95rem;
-      font-weight: 500;
-      line-height: 1.6;
-    }
-    .story-time {
-      margin-top: var(--space-md);
-      font-size: 0.8rem;
-      color: var(--gray-300);
-    }
-
-    /* ============================================
-       OBI SECTION
-       ============================================ */
-    .obi-section {
-      position: relative;
-      overflow: hidden;
-    }
-    .obi-section::before {
-      content: '';
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse at 30% 50%, rgba(168,85,247,0.08), transparent 60%),
-        radial-gradient(ellipse at 70% 50%, rgba(245,158,11,0.05), transparent 60%);
-      pointer-events: none;
-    }
-    .obi-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-4xl);
-      align-items: center;
-    }
-    .obi-preview {
-      position: relative;
-      border-radius: var(--radius-xl);
-      background: var(--void-light);
-      border: 1px solid var(--void-border);
-      padding: var(--space-xl);
-      overflow: hidden;
-    }
-    .obi-preview::before {
-      content: '';
-      position: absolute; inset: -1px;
-      border-radius: var(--radius-xl);
-      padding: 1px;
-      background: linear-gradient(135deg, var(--purple-dim), transparent 40%, transparent 60%, rgba(245,158,11,0.15));
-      mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      mask-composite: exclude;
-      -webkit-mask-composite: xor;
-      pointer-events: none;
-    }
-    .obi-chat-window {
-      background: var(--void);
-      border-radius: var(--radius-md);
-      padding: var(--space-lg);
-    }
-    .chat-msg {
-      margin-bottom: var(--space-md);
-      padding: 0.75rem 1rem;
-      border-radius: var(--radius-md);
-      font-size: 0.9rem;
-      line-height: 1.6;
-      max-width: 90%;
-    }
-    .chat-user {
-      background: var(--purple-dim);
-      border: 1px solid rgba(168,85,247,0.2);
-      margin-left: auto;
-    }
-    .chat-ai {
-      background: var(--void-lighter);
-      border: 1px solid var(--void-border);
-    }
-    .chat-label {
-      font-size: 0.7rem; font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 0.25rem;
-      display: block;
-    }
-    .chat-label-user { color: var(--purple); }
-    .chat-label-ai { color: var(--gold); }
-
-    .obi-info { position: relative; z-index: 1; }
-    .obi-info h2 {
-      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
-      font-weight: 800;
-      color: var(--white);
-      margin-bottom: var(--space-lg);
-      letter-spacing: -0.02em;
-    }
-    .obi-info > p {
-      color: var(--gray-200);
-      font-size: 1.05rem;
-      line-height: 1.75;
-      margin-bottom: var(--space-lg);
-    }
-    .obi-info .quote-line {
-      color: var(--gray-300);
-      font-style: italic;
-      font-size: 0.95rem;
-      margin-bottom: var(--space-2xl);
-    }
-    .obi-features-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-lg);
-      margin-bottom: var(--space-2xl);
-    }
-    .obi-feat {
-      padding: var(--space-lg);
-      border-radius: var(--radius-md);
-      background: rgba(22,27,34,0.6);
-      border: 1px solid var(--void-border);
-    }
-    .obi-feat h4 {
-      font-size: 0.95rem; font-weight: 700;
-      color: var(--white);
-      margin-bottom: 0.25rem;
-    }
-    .obi-feat p {
-      font-size: 0.85rem;
-      color: var(--gray-200);
-      line-height: 1.55;
-    }
-
-    /* ============================================
-       PRICING
-       ============================================ */
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: var(--space-lg);
-    }
-    .pricing-card {
-      padding: var(--space-2xl);
-      border-radius: var(--radius-lg);
-      background: var(--void-light);
-      border: 1px solid var(--void-border);
-      transition: all var(--duration) var(--ease);
-      text-align: center;
-      position: relative;
-    }
-    .pricing-card.featured {
-      border-color: var(--gold-dim);
-      background: linear-gradient(180deg, rgba(245,158,11,0.05), var(--void-light));
-    }
-    .pricing-card.featured::before {
-      content: 'MOST POPULAR';
-      position: absolute;
-      top: -12px; left: 50%; transform: translateX(-50%);
-      padding: 0.25rem 1rem;
-      background: var(--gold);
-      color: var(--void);
-      font-size: 0.65rem; font-weight: 800;
-      letter-spacing: 0.1em;
-      border-radius: var(--radius-full);
-    }
-    .pricing-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 48px rgba(0,0,0,0.2);
-    }
-    .tier-icon { font-size: 2.5rem; margin-bottom: var(--space-md); }
-    .pricing-card h3 {
-      font-size: 1.25rem; font-weight: 700;
-      color: var(--white);
-      margin-bottom: 0.25rem;
-    }
-    .tier-desc {
-      color: var(--gray-300);
-      font-size: 0.85rem;
-      margin-bottom: var(--space-lg);
-    }
-    .price {
-      font-size: 2rem; font-weight: 800;
-      color: var(--white);
-    }
-    .price-unit {
-      font-size: 0.85rem; font-weight: 400;
-      color: var(--gray-300);
-    }
-    .includes {
-      list-style: none;
-      margin-top: var(--space-xl);
-      text-align: left;
-    }
-    .includes li {
-      padding: 0.5rem 0;
-      font-size: 0.9rem;
-      color: var(--gray-200);
-      display: flex; align-items: center; gap: 0.5rem;
-    }
-    .includes li::before {
-      content: '✓';
-      color: var(--success);
-      font-weight: 700;
-      font-size: 0.85rem;
-      flex-shrink: 0;
-    }
-    .pricing-note {
-      margin-top: var(--space-2xl);
-      font-size: 0.9rem;
-      color: var(--gray-300);
-      font-style: italic;
-      text-align: center;
-    }
-
-    /* ============================================
-       FAQ SECTION
-       ============================================ */
-    .faq-list {
-      max-width: 720px;
-      margin: 0 auto;
-    }
-    .faq-item {
-      border-bottom: 1px solid var(--void-border);
-    }
-    .faq-question {
-      width: 100%;
-      background: none; border: none;
-      padding: var(--space-lg) 0;
-      font-family: var(--font);
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--white);
-      text-align: left;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: var(--space-md);
-      transition: color var(--duration);
-    }
-    .faq-question:hover { color: var(--gold); }
-    .faq-icon {
-      font-size: 1.25rem;
-      color: var(--gray-400);
-      transition: transform var(--duration) var(--ease);
-      flex-shrink: 0;
-    }
-    .faq-item.active .faq-icon {
-      transform: rotate(45deg);
-      color: var(--purple);
-    }
-    .faq-answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.4s var(--ease), padding 0.4s;
-      color: var(--gray-200);
-      font-size: 0.95rem;
-      line-height: 1.7;
-    }
-    .faq-item.active .faq-answer {
-      max-height: 300px;
-      padding-bottom: var(--space-lg);
-    }
-
-    /* ============================================
-       COMPARISON TABLE
-       ============================================ */
-    .compare-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: var(--space-lg);
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    .compare-card {
-      padding: var(--space-2xl);
-      border-radius: var(--radius-lg);
-      border: 1px solid var(--void-border);
-    }
-    .compare-old {
-      background: rgba(248,81,73,0.03);
-      border-color: rgba(248,81,73,0.15);
-    }
-    .compare-new {
-      background: rgba(63,185,80,0.03);
-      border-color: rgba(63,185,80,0.15);
-    }
-    .compare-card h3 {
-      font-size: 1.15rem; font-weight: 700;
-      margin-bottom: var(--space-lg);
-    }
-    .compare-old h3 { color: var(--danger); }
-    .compare-new h3 { color: var(--success); }
-    .compare-list {
-      list-style: none;
-    }
-    .compare-list li {
-      padding: 0.6rem 0;
-      font-size: 0.9rem;
-      color: var(--gray-200);
-      display: flex; align-items: flex-start; gap: 0.5rem;
-      line-height: 1.5;
-    }
-    .compare-list li .icon { flex-shrink: 0; font-size: 0.85rem; margin-top: 0.1rem; }
-    .compare-old .compare-list li .icon { color: var(--danger); }
-    .compare-new .compare-list li .icon { color: var(--success); }
-
-    /* ============================================
-       CTA SECTION
-       ============================================ */
-    .cta-section {
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-    .cta-section::before {
-      content: '';
-      position: absolute; inset: 0;
-      background:
-        radial-gradient(ellipse at 50% 100%, rgba(168,85,247,0.12), transparent 60%);
-      pointer-events: none;
-    }
-    .cta-section h2 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      font-weight: 800;
-      color: var(--white);
-      margin-bottom: var(--space-md);
-      letter-spacing: -0.02em;
-    }
-    .cta-section > .container > p {
-      font-size: 1.1rem;
-      color: var(--gray-200);
-      max-width: 540px;
-      margin: 0 auto var(--space-2xl);
-      line-height: 1.7;
-    }
-    .waitlist-form {
-      display: flex; gap: 0.75rem;
-      justify-content: center; flex-wrap: wrap;
-      max-width: 480px;
-      margin: 0 auto var(--space-md);
-    }
-    .waitlist-form input[type="email"] {
-      flex: 1; min-width: 240px;
-      padding: 0.85rem 1.25rem;
-      border: 1px solid var(--void-border);
-      border-radius: var(--radius-md);
-      font-family: var(--font);
-      font-size: 1rem;
-      background: var(--void-light);
-      color: var(--white);
-      outline: none;
-      transition: all var(--duration);
-    }
-    .waitlist-form input[type="email"]::placeholder { color: var(--gray-400); }
-    .waitlist-form input[type="email"]:focus {
-      border-color: var(--purple);
-      box-shadow: 0 0 0 3px var(--purple-dim);
-    }
-    .waitlist-form button {
-      padding: 0.85rem 2rem;
-      border-radius: var(--radius-md);
-      background: var(--gold);
-      color: var(--void);
-      font-family: var(--font);
-      font-weight: 700; font-size: 1rem;
-      border: none; cursor: pointer;
-      transition: all var(--duration);
-    }
-    .waitlist-form button:hover {
-      background: var(--gold-light);
-      transform: translateY(-1px);
-      box-shadow: 0 4px 16px var(--gold-glow);
-    }
-    .waitlist-success {
-      display: none;
-      color: var(--success);
-      font-weight: 600;
-      font-size: 1.1rem;
-      margin-top: var(--space-md);
-    }
-    .waitlist-note {
-      font-size: 0.8rem;
-      color: var(--gray-400);
-      margin-top: var(--space-md);
-    }
-
-    /* ============================================
-       STATS BAR
-       ============================================ */
-    .stats-bar {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: var(--space-lg);
-      text-align: center;
-      padding: var(--space-3xl) 0;
-    }
-    .stat-item h3 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      font-weight: 800;
-      color: var(--white);
-      margin-bottom: var(--space-xs);
-    }
-    .stat-item h3 .accent { color: var(--gold); }
-    .stat-item p {
-      font-size: 0.85rem;
-      color: var(--gray-300);
-      font-weight: 500;
-    }
-
-    /* ============================================
-       BACK TO TOP
-       ============================================ */
-    .back-to-top {
-      position: fixed;
-      bottom: 2rem; right: 2rem;
-      width: 44px; height: 44px;
-      border-radius: 50%;
-      background: var(--void-lighter);
-      border: 1px solid var(--void-border);
-      color: var(--gray-200);
-      font-size: 1.1rem;
-      display: flex; align-items: center; justify-content: center;
-      cursor: pointer;
-      z-index: 900;
-      opacity: 0; pointer-events: none;
-      transition: all var(--duration);
-      text-decoration: none;
-    }
-    .back-to-top.visible {
-      opacity: 1;
-      pointer-events: auto;
-    }
-    .back-to-top:hover {
-      background: var(--purple-dim);
-      border-color: var(--purple);
-      color: var(--purple);
-      transform: translateY(-2px);
-    }
-
-    /* ============================================
-       FOOTER
-       ============================================ */
-    footer {
-      background: var(--void-light);
-      border-top: 1px solid var(--void-border);
-      padding: var(--space-4xl) 0 var(--space-2xl);
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: var(--space-3xl);
-      margin-bottom: var(--space-3xl);
-    }
-    .footer-brand p {
-      color: var(--gray-300);
-      font-size: 0.9rem;
-      line-height: 1.65;
-      margin-top: var(--space-md);
-      max-width: 280px;
-    }
-    .footer-col h4 {
-      font-size: 0.8rem; font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--gray-200);
-      margin-bottom: var(--space-lg);
-    }
-    .footer-col a {
-      display: block;
-      font-size: 0.9rem;
-      color: var(--gray-300);
-      text-decoration: none;
-      padding: 0.3rem 0;
-      transition: color var(--duration);
-    }
-    .footer-col a:hover { color: var(--gold); }
-    .footer-bottom {
-      padding-top: var(--space-xl);
-      border-top: 1px solid var(--void-border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: var(--space-md);
-    }
-    .footer-bottom p { font-size: 0.8rem; color: var(--gray-400); }
-    .footer-links {
-      display: flex; gap: var(--space-lg);
-    }
-    .footer-links a {
-      font-size: 0.8rem;
-      color: var(--gray-400);
-      text-decoration: none;
-      transition: color var(--duration);
-    }
-    .footer-links a:hover { color: var(--gold); }
-    .footer-quote-text {
-      text-align: center;
-      font-style: italic;
-      font-size: 0.85rem;
-      color: var(--gray-400);
-      max-width: 520px;
-      margin: var(--space-2xl) auto 0;
-      line-height: 1.6;
-    }
-
-    /* ============================================
-       SCROLL PROGRESS BAR
-       ============================================ */
-    .scroll-progress {
-      position: fixed; top: 0; left: 0;
-      height: 2px; width: 0%;
-      background: linear-gradient(90deg, var(--purple), var(--gold));
-      z-index: 1001;
-      transition: width 0.1s linear;
-    }
-
-    /* ============================================
-       RESPONSIVE
-       ============================================ */
-    @media (max-width: 1024px) {
-      .obi-grid { grid-template-columns: 1fr; gap: var(--space-2xl); }
-      .obi-preview { order: 2; }
-      .pillars-grid { grid-template-columns: 1fr; }
-      .pricing-grid { grid-template-columns: 1fr; max-width: 400px; margin-left: auto; margin-right: auto; }
-    }
-
-    @media (max-width: 768px) {
-      .nav-links, .nav-cta { display: none; }
-      .nav-mobile-toggle { display: block; }
-
-      .hero { min-height: auto; padding: 7rem 0 4rem; }
-      .hero h1 { font-size: clamp(2rem, 8vw, 3rem); }
-
-      .section { padding: var(--space-3xl) 0; }
-      .section-header { margin-bottom: var(--space-2xl); }
-
-      .problem-grid { grid-template-columns: 1fr; }
-      .stories-grid { grid-template-columns: 1fr; }
-      .compare-grid { grid-template-columns: 1fr; }
-      .obi-features-list { grid-template-columns: 1fr; }
-      .stats-bar { grid-template-columns: repeat(2, 1fr); }
-
-      .footer-grid { grid-template-columns: 1fr 1fr; }
-      .footer-bottom { flex-direction: column; text-align: center; }
-
-      .container, .container-narrow { padding: 0 var(--space-lg); }
-
-      .scroll-indicator { display: none; }
-    }
-
-    @media (max-width: 480px) {
-      .footer-grid { grid-template-columns: 1fr; }
-      .stats-bar { grid-template-columns: 1fr 1fr; gap: var(--space-md); }
-      .hero-cta { flex-direction: column; align-items: center; }
-      .hero-cta .btn { width: 100%; justify-content: center; }
-      .waitlist-form { flex-direction: column; }
-      .waitlist-form input[type="email"] { min-width: unset; }
-    }
-
-    /* Reduced motion */
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-      }
-      .reveal { opacity: 1; transform: none; }
-      html { scroll-behavior: auto; }
-    }
-
-    /* Print */
-    @media print {
-      .nav, .bg-glow, .hero-bg, .hero-grid, .scroll-progress, .back-to-top,
-      .scroll-indicator { display: none !important; }
-      body { background: white; color: black; }
-      .hero { min-height: auto; padding: 2rem 0; }
-      .section { padding: 2rem 0; }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/obi-widget.css">
 </head>
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+<body class="assessment-page" data-page="assessment">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Scroll progress bar -->
-  <div class="scroll-progress" id="scrollProgress" role="presentation"></div>
-
-  <!-- Background glow -->
-  <div class="bg-glow" aria-hidden="true"></div>
-
-  <!-- ============================================
-       NAVIGATION
-       ============================================ -->
-  <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a href="/" class="nav-logo" aria-label="Natural English Training home">Natural English<span style="color:var(--gold)">.</span></a>
-      <ul class="nav-links">
-        <li><a href="#method">Method</a></li>
-        <li><a href="#stories">Results</a></li>
-        <li><a href="#obi">OBI</a></li>
-        <li><a href="#pricing">Pricing</a></li>
-        <li><a href="testimonials.html">Stories</a></li>
-        <li><a href="#faq">FAQ</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="assessment.html">Assessment</a></li></li>
-        <li><a href="https://net-pet-ai.mrmichaelhobbs1234.workers.dev" target="_blank">Login / Practice</a></li>
-      </ul>
-      <a href="#start" class="nav-cta">Get Started →</a>
-      <button class="nav-mobile-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="index.html" aria-label="Natural English Training — home">
+        <img src="assets/brand/NET-PHXRISING-LOGO.webp" alt="NET logo" width="40" height="40" fetchpriority="high">
+        <span>
+          Natural English Training
+          <small>Assessment • Founder • NET-PET-AI</small>
+        </span>
+      </a>
+      <nav class="global-nav" aria-label="Site navigation">
+        <a aria-current="page" href="index.html">Assessment</a>
+        <a href="about.html">About Michael</a>
+        <a href="about.html#netpet">NET-PET-AI</a>
+      </nav>
+      <a class="topbar-cta" href="#submission">Submit</a>
     </div>
-  </nav>
+  </header>
 
-  <!-- Mobile nav overlay -->
-    <div class="nav-mobile" id="navMobile" role="dialog" aria-label="Mobile navigation">
-      <button class="nav-mobile-close" id="menuClose" aria-label="Close menu">✕</button>
-      <a href="#method">Method</a>
-      <a href="#stories">Results</a>
-      <a href="#obi">OBI</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-      <a href="gallery.html">Gallery</a>
-      <a href="assessment.html">Assessment</a>
-      <a href="https://net-pet-ai.mrmichaelhobbs1234.workers.dev" target="_blank">Login / Practice</a>
-      <a href="#start" class="btn btn-gold">Get Started →</a>
-    </div>
-
-  <main id="main-content">
-    <!-- ============================================
-         HERO
-         ============================================ -->
+  <main class="site-main" id="main-content">
     <section class="hero">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="hero-grid" aria-hidden="true"></div>
-
-      <div class="container">
-        <div class="hero-content">
-          <div class="hero-badge">
-            <span class="badge-dot"></span>
-            🇻🇳 Built for Vietnamese speakers in Ho Chi Minh City
+      <div class="shell hero-panel">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Lakeview City · District 2 · Human reviewed</span>
+            <div>
+              <h1 class="hero-title">The Tiger Assessment</h1>
+              <p class="hero-subtitle">No instant score — real follow-up within 24 hours.</p>
+            </div>
+            <p class="hero-lead">A premium bilingual diagnostic covering phonics, reading, writing, and speaking. Your family completes the assessment, downloads the submission pack, and NET contacts you within 24 hours to book your free in-person or video-call class.</p>
+            <p class="vi">Bài đánh giá này không trả kết quả ngay. NET sẽ xem xét bài nộp, nghe ghi âm, và liên hệ trong 24 giờ để hẹn buổi học thử miễn phí — trực tiếp nếu ở gần, video call nếu ở xa.</p>
+            <div class="button-row">
+              <a class="button button-primary" href="#section1">Start Assessment</a>
+              <a class="button button-secondary" href="#dossierSlideshow">View Tiger Dossier</a>
+            </div>
+            <div class="pill-row">
+              <span class="pill">42 phonics sounds</span>
+              <span class="pill">Local audio capture</span>
+              <span class="pill">Bilingual VI + EN</span>
+              <span class="pill">Export-ready data</span>
+            </div>
+            <div class="status-grid">
+              <article class="status-card">
+                <strong>Human Review</strong>
+                <p>Every submission is reviewed by Michael personally, not scored by an algorithm. The assessment leads into a real conversation.</p>
+              </article>
+              <article class="status-card">
+                <strong>Free Class</strong>
+                <p>The follow-up is the close. Local families get an in-person trial class; remote learners get a dedicated video-call session.</p>
+              </article>
+              <article class="status-card">
+                <strong>Full Diagnostic</strong>
+                <p>Phonics, reading aloud, writing, and free speaking — five complete sections with bilingual prompts throughout.</p>
+              </article>
+            </div>
           </div>
 
-          <h1>You're already a Tiger<br>in Vietnamese. <span class="highlight">Find that voice in English.</span></h1>
-
-          <p class="hero-sub">You're not bad at English. You've been taught to be afraid of it. We fix that — with real conversations, zero shame, and an AI that learns how you think.</p>
-
-          <div class="hero-cta">
-            <a href="#start" class="btn btn-gold btn-lg">Join the Waitlist →</a>
-            <a href="#method" class="btn btn-secondary btn-lg">See the Method</a>
+          <div class="visual-stage" aria-hidden="true">
+            <div class="visual-stage-main">
+              <img src="assets/brand/NET-LION-VOICE-4.png" alt="NET Tiger campaign artwork" fetchpriority="high">
+            </div>
+            <div class="visual-stage-grid">
+              <article class="hero-card">
+                <img src="assets/dossier/covers/the-tiger-dossier.webp" alt="The Tiger Dossier cover" loading="lazy">
+                <div class="hero-card-copy">
+                  <span>Tiger Dossier</span>
+                  <p>The brand story — click through inside the page.</p>
+                </div>
+              </article>
+              <article class="hero-card">
+                <img src="assets/dossier/covers/mouse-to-tiger.webp" alt="Mouse to Tiger cover" loading="lazy">
+                <div class="hero-card-copy">
+                  <span>Mouse to Tiger</span>
+                  <p>The psychological spine of the NET method.</p>
+                </div>
+              </article>
+            </div>
           </div>
-
-          <p class="hero-quote">"Language is not labels — it is consequences. The student who learns a word to pass a test will forget it. The student who learns a word because something depends on it will carry it forever."</p>
         </div>
-      </div>
-
-      <div class="scroll-indicator" aria-hidden="true">
-        <span></span>
       </div>
     </section>
 
-    <!-- ============================================
-         STATS BAR
-         ============================================ -->
-    <hr class="divider">
-    <div class="container">
-      <div class="stats-bar reveal">
-        <div class="stat-item">
-          <h3><span class="accent">41</span></h3>
-          <p>Source Documents</p>
+    <nav class="shell local-nav" aria-label="Jump to assessment section">
+      <a href="#assessmentBrief">Brief</a>
+      <a href="#dossierSlideshow">Dossier</a>
+      <a href="#listeningLounge">Listening</a>
+      <a href="#section1">About You</a>
+      <a href="#section2">Phonics</a>
+      <a href="#section3">Reading</a>
+      <a href="#section4">Writing</a>
+      <a href="#section5">Speaking</a>
+      <a href="#submission">Submit</a>
+    </nav>
+
+    <section class="shell section-shell" id="assessmentBrief" aria-label="Assessment overview">
+      <div class="workflow-grid">
+        <article class="workflow-card">
+          <strong>01 · Diagnostic</strong>
+          <h3>Real data, not guesswork</h3>
+          <p>Five sections capture identity, phonics accuracy, reading fluency, writing range, and spoken confidence — everything NET needs before the first real class.</p>
+        </article>
+        <article class="workflow-card">
+          <strong>02 · Human Review</strong>
+          <h3>No instant-result theater</h3>
+          <p>Michael listens to the recordings and reads the written answers. Families receive an honest assessment, not a generic score from a form backend.</p>
+        </article>
+        <article class="workflow-card">
+          <strong>03 · Free Class</strong>
+          <h3>The submission is the start</h3>
+          <p>The end of the assessment is the beginning of the relationship. Contact comes within 24 hours with a free class invitation and a real plan.</p>
+        </article>
+      </div>
+      <div class="info-strip">
+        <div>
+          <strong>How it works</strong>
+          <p>Complete all five sections, download the submission pack, and send it to NET. Michael reviews everything personally and contacts your family within 24 hours.</p>
         </div>
-        <div class="stat-item">
-          <h3><span class="accent">100+</span></h3>
-          <p>Classroom Hours</p>
+        <div>
+          <strong>What you get</strong>
+          <p>A free trial class — in person at Lakeview City if you are local, or a dedicated video call if you are anywhere else in the world.</p>
         </div>
-        <div class="stat-item">
-          <h3>24/<span class="accent">7</span></h3>
-          <p>AI Tutor Access</p>
+      </div>
+    </section>
+
+    <section class="shell section-shell panel" id="dossierSlideshow" aria-label="Tiger Dossier slideshow">
+      <div class="section-header">
+        <div class="section-copy-block">
+          <span class="section-eyebrow">Story deck</span>
+          <h2 class="section-title">Tiger Dossier Storyline</h2>
+          <p class="section-copy">The full brand story built in as a click-through deck. Tap the image or the thumbnails to move through each chapter — no download, no interruption.</p>
         </div>
-        <div class="stat-item">
-          <h3>🐭→<span class="accent">🐯</span></h3>
-          <p>Proven Method</p>
+        <div class="pill-row">
+          <span class="pill">Click to advance</span>
+          <span class="pill">6 chapters</span>
         </div>
+      </div>
+      <div class="panel-body story-layout">
+        <div class="story-stage">
+          <div class="story-frame" role="img" aria-label="Tiger dossier slide viewer — click to advance">
+            <img id="storySlide" src="assets/dossier/tiger-dossier/slide-01.webp" alt="Tiger dossier slide 1" fetchpriority="high">
+            <div class="story-overlay">
+              <span class="story-kicker">Tiger dossier</span>
+              <h3 id="storyTitle">Lakeview opener</h3>
+              <p class="story-summary" id="storySummary">A polished first impression for parents and professionals who want a real assessment path, not another generic center brochure.</p>
+            </div>
+          </div>
+          <div class="story-controls">
+            <div class="story-actions">
+              <button class="story-button" id="storyPrev" type="button" aria-label="Previous chapter">Back</button>
+              <button class="story-button" id="storyNext" type="button" aria-label="Next chapter">Forward</button>
+            </div>
+            <div class="story-meta">
+              <span class="slide-count" id="storyMeta" aria-live="polite">Chapter 01 / 06</span>
+            </div>
+          </div>
+          <div class="story-thumbs" id="storyThumbs" role="tablist" aria-label="Jump to chapter"></div>
+        </div>
+
+        <aside class="story-shelf" aria-label="Related brand decks">
+          <article class="deck-card">
+            <div class="deck-cover"><img src="assets/dossier/covers/mouse-to-tiger.webp" alt="Mouse to Tiger cover" loading="lazy"></div>
+            <div class="deck-card-body">
+              <strong>Mouse to Tiger</strong>
+              <h3>Identity shift, not worksheet culture</h3>
+              <p>The psychological spine of NET: move learners from quiet compliance to visible, powerful confidence in English.</p>
+            </div>
+          </article>
+          <article class="deck-card">
+            <div class="deck-cover"><img src="assets/dossier/covers/breaking-the-english-ceiling.webp" alt="Breaking the English Ceiling cover" loading="lazy"></div>
+            <div class="deck-card-body">
+              <strong>Breaking the Ceiling</strong>
+              <h3>Why the ceiling exists</h3>
+              <p>Context for Lakeview City families: the surrounding premium environment reinforces location, status, and real English confidence.</p>
+            </div>
+          </article>
+          <article class="deck-card">
+            <div class="deck-cover"><img src="assets/dossier/covers/tiger-mode-evolution.webp" alt="Tiger Mode Evolution cover" loading="lazy"></div>
+            <div class="deck-card-body">
+              <strong>Tiger Mode</strong>
+              <h3>Evolution, not repetition</h3>
+              <p>The real goal is not better test scores. It is a student who walks into any room and speaks with visible authority.</p>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+
+    <section class="shell section-shell panel" id="listeningLounge" aria-label="Listening Lounge">
+      <div class="section-header">
+        <div class="section-copy-block">
+          <span class="section-eyebrow">Brand media</span>
+          <h2 class="section-title">Listening Lounge</h2>
+          <p class="section-copy">Hear the NET philosophy directly. Both podcasts and the brand film are embedded so families can listen and watch before, during, or after completing the assessment.</p>
+        </div>
+      </div>
+      <div class="panel-body listening-grid">
+        <article class="media-card">
+          <div class="media-image">
+            <img src="assets/dossier/tiger-dossier/slide-06.webp" alt="Brain-based English learning graphic" loading="lazy">
+          </div>
+          <div class="media-card-body">
+            <strong>Podcast 01</strong>
+            <h3>Giỏi tiếng Anh nhờ cơ chế não</h3>
+            <p>Brain-based English learning — why comprehension and rhythm beat memorization every time.</p>
+            <audio controls preload="none" aria-label="Podcast 01: Giỏi tiếng Anh nhờ cơ chế não">
+              <source data-asset="brainPodcast" type="audio/mp4">
+              Your browser does not support audio playback.
+            </audio>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div class="media-image">
+            <img src="assets/brand/Facebook-Banner-Marketing.png" alt="NET AI English learning" loading="lazy">
+          </div>
+          <div class="media-card-body">
+            <strong>Podcast 02</strong>
+            <h3>Làm chủ tiếng Anh AI cùng NET</h3>
+            <p>AI-forward English: why mastering language and AI together is the most powerful skill stack for 2025 and beyond.</p>
+            <audio controls preload="none" aria-label="Podcast 02: Làm chủ tiếng Anh AI cùng NET">
+              <source data-asset="aiPodcast" type="audio/mp4">
+              Your browser does not support audio playback.
+            </audio>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div class="media-image">
+            <img src="assets/brand/Natural-English-Training-Banner.png" alt="Natural English Training banner" loading="lazy">
+          </div>
+          <div class="media-card-body">
+            <strong>Brand Film</strong>
+            <h3>NET — Một Bản Sắc Mới</h3>
+            <p>The NET brand story in motion. A new identity for English learning in Vietnam — on your terms, in your voice.</p>
+            <video controls preload="metadata" poster="assets/brand/Natural-English-Training-Banner.png" aria-label="NET brand film: Một Bản Sắc Mới">
+              <source data-asset="brandFilm" type="video/mp4">
+              Your browser does not support video playback.
+            </video>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="shell progress-shell" aria-label="Assessment completion progress">
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="progressText">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <div class="progress-meta">
+        <span id="progressText">Assessment progress · Part 1 of 5</span>
+        <span id="progressPct">0%</span>
       </div>
     </div>
-    <hr class="divider">
 
-    <!-- ============================================
-         THE PROBLEM
-         ============================================ -->
-    <section class="section" aria-labelledby="problem-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-label">The Problem</div>
-          <h2 class="section-title" id="problem-heading">Why English centers<br>aren't working for you</h2>
-          <p class="section-subtitle">Traditional methods assume mistakes are the problem. For Vietnamese learners, the real problem is silence — a rational response to systems that punish public error with social shame.</p>
-        </div>
-
-        <div class="problem-grid">
-          <div class="problem-card reveal reveal-delay-1">
-            <h4>Face-saving culture → Silence</h4>
-            <p>Accuracy obsession in the classroom creates silence, not improvement. Students won't speak if speaking wrong means losing face.</p>
-          </div>
-          <div class="problem-card reveal reveal-delay-2">
-            <h4>Tonal L1 → Anxiety</h4>
-            <p>Phoneme-by-phoneme correction of Vietnamese speakers produces anxiety, not better pronunciation. Prosody matters more than individual sounds.</p>
-          </div>
-          <div class="problem-card reveal reveal-delay-3">
-            <h4>Centers create dependency</h4>
-            <p>They whisper answers to inflate scores. They follow rigid textbooks. They need you to keep paying — so they never teach you to be independent.</p>
-          </div>
-        </div>
-      </div>
+    <section class="shell microphone-banner" id="micPrompt" aria-label="Microphone access">
+      <p><strong>Microphone needed</strong> — recordings stay on this device until you download and share the submission pack.</p>
+      <p class="vi">Bài đánh giá cần microphone cho phần phát âm và nói. File ghi âm vẫn trên thiết bị của bạn cho đến khi tải submission pack.</p>
+      <button class="mic-button" id="requestMicBtn" type="button">Allow Microphone · Cho phép Microphone</button>
     </section>
 
-    <!-- ============================================
-         COMPARISON
-         ============================================ -->
-    <section class="section section-alt" aria-labelledby="compare-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-label">The Difference</div>
-          <h2 class="section-title" id="compare-heading">Old way vs. <span class="gradient-text">NET way</span></h2>
-        </div>
-
-        <div class="compare-grid">
-          <div class="compare-card compare-old reveal reveal-delay-1">
-            <h3>❌ Traditional Centers</h3>
-            <ul class="compare-list">
-              <li><span class="icon">✗</span> Punish mistakes with shame</li>
-              <li><span class="icon">✗</span> Rigid textbook curriculum</li>
-              <li><span class="icon">✗</span> Grammar drills with no context</li>
-              <li><span class="icon">✗</span> Inflated scores to keep you paying</li>
-              <li><span class="icon">✗</span> Same pace for every student</li>
-              <li><span class="icon">✗</span> "Practice" means memorize</li>
-            </ul>
-          </div>
-          <div class="compare-card compare-new reveal reveal-delay-2">
-            <h3>✓ Natural English Training</h3>
-            <ul class="compare-list">
-              <li><span class="icon">✓</span> Permission over perfection</li>
-              <li><span class="icon">✓</span> Your interests = your curriculum</li>
-              <li><span class="icon">✓</span> Grammar through natural conversation</li>
-              <li><span class="icon">✓</span> Honest progress tracking</li>
-              <li><span class="icon">✓</span> AI adapts to your level 24/7</li>
-              <li><span class="icon">✓</span> "Practice" means real conversation</li>
-            </ul>
-          </div>
-        </div>
+    <section class="shell section-shell panel form-panel" id="section1" aria-label="Part 1: About You">
+      <div class="form-banner" style="--banner-image:url('../dossier/tiger-dossier/slide-01.webp');">
+        <span class="section-step">Part 1</span>
+        <h2 class="section-title">About You</h2>
+        <p class="section-copy">Identity, learning history, interests, and motivation. This context helps Michael personalise the follow-up class from day one.</p>
       </div>
-    </section>
-
-    <!-- ============================================
-         METHOD / 4 PILLARS
-         ============================================ -->
-    <section class="section" id="method" aria-labelledby="method-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-label">The Method</div>
-          <h2 class="section-title" id="method-heading">Four pillars. Built from hundreds<br>of hours in Vietnamese classrooms.</h2>
-          <p class="section-subtitle">The Michael Method wasn't designed in a conference room. It emerged from 41 source documents of live classroom chaos, failures, breakthroughs, and behavioral observations — right here in Vietnam.</p>
-        </div>
-
-        <div class="pillars-grid">
-          <div class="pillar-card reveal reveal-delay-1">
-            <div class="pillar-number">1</div>
-            <h3>Emotional Translation</h3>
-            <p>We connect new English words to emotions you already own in Vietnamese. Not dictionary definitions — real memories, real feelings, real stakes.</p>
-            <div class="pillar-proof"><strong>Result:</strong> Students use words outside class, spontaneously, in real situations — because the word lives in a memory, not a flashcard.</div>
+      <div class="form-content">
+        <div class="field-grid">
+          <div class="field">
+            <label for="fullName">Full Name <span class="vi">(Họ và tên)</span></label>
+            <input type="text" id="fullName" autocomplete="name" placeholder="Nguyen Van A…">
           </div>
-          <div class="pillar-card reveal reveal-delay-2">
-            <div class="pillar-number">2</div>
-            <h3>Tribal Engagement</h3>
-            <p>Your interests become your curriculum. Football, gaming, cooking, career goals — when something is at stake, you stop thinking about grammar and start thinking in English.</p>
-            <div class="pillar-proof"><strong>Result:</strong> Students argue in English because they want to win — not because the teacher asked them to speak.</div>
+          <div class="field">
+            <label for="age">Age <span class="vi">(Tuổi)</span></label>
+            <input type="number" id="age" inputmode="numeric" placeholder="12" min="4" max="80">
           </div>
-          <div class="pillar-card reveal reveal-delay-3">
-            <div class="pillar-number">3</div>
-            <h3>Stealth Correction</h3>
-            <p>We fix your mistakes without interrupting your flow. No "actually, it's..." No red pen. Just natural modeling woven into real conversation.</p>
-            <div class="pillar-proof"><strong>Result:</strong> Accuracy improves alongside confidence — not at the expense of it. You never feel corrected.</div>
+          <div class="field">
+            <label for="school">School / Job <span class="vi">(Trường học / Công việc)</span></label>
+            <input type="text" id="school" autocomplete="organization" placeholder="Trường THCS…">
           </div>
-          <div class="pillar-card reveal reveal-delay-4">
-            <div class="pillar-number">4</div>
-            <h3>Narrative Escalation</h3>
-            <p>Every lesson is a story with rising stakes. You're not memorizing a word list — you're the negotiator, the detective, the hero. The vocabulary you need is the vocabulary the story needs.</p>
-            <div class="pillar-proof"><strong>Result:</strong> Students remember vocabulary at 3x the rate of traditional word lists — because the words are attached to stories, not pages.</div>
+          <div class="field">
+            <label for="engHistory">How long have you studied English? <span class="vi">(Học tiếng Anh bao lâu?)</span></label>
+            <select id="engHistory" autocomplete="off">
+              <option value="">— Chọn / Select —</option>
+              <option value="never">Chưa bao giờ / Never</option>
+              <option value="<1year">Dưới 1 năm / Less than 1 year</option>
+              <option value="1-3years">1–3 năm / 1–3 years</option>
+              <option value="3-5years">3–5 năm / 3–5 years</option>
+              <option value="5+years">Hơn 5 năm / More than 5 years</option>
+            </select>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         STORIES / TESTIMONIALS
-         ============================================ -->
-    <section class="section section-alt" id="stories" aria-labelledby="stories-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-label">Real Results</div>
-          <h2 class="section-title" id="stories-heading">Every student starts as a Mouse.<br>Here's what happens <span class="gradient-text">next.</span></h2>
-          <p class="section-subtitle">These are real transformations from our classrooms in Ho Chi Minh City. Real people. Real progress. Real timelines.</p>
-        </div>
-
-        <div class="stories-grid">
-          <div class="story-card reveal reveal-delay-1">
-            <span class="story-tag tag-mouse">🐭 Mouse → Cub</span>
-            <h4>The Terrified Mother</h4>
-            <p class="story-before">Hands shaking during registration. First English class ever. Enrolled after her daughter started. Could barely say her name.</p>
-            <p class="story-after">"My name is Mai. I have two children. I like cooking." — Unprompted. Voice steady. 60 minutes.</p>
-            <p class="story-time">Transformation: Session 1</p>
-          </div>
-          <div class="story-card reveal reveal-delay-2">
-            <span class="story-tag tag-mouse">🐭 Mouse → Cub</span>
-            <h4>The Phone Addict</h4>
-            <p class="story-before">16 years old. Parent-forced enrollment. Slouching, no eye contact. "This is boring" at minute 7.</p>
-            <p class="story-after">Spoke for 4 consecutive minutes explaining the TikTok algorithm — in English. First voluntary sentence of the entire enrollment.</p>
-            <p class="story-time">Pivot: "You're the teacher. Explain TikTok to me like I'm 50."</p>
-          </div>
-          <div class="story-card reveal reveal-delay-3">
-            <span class="story-tag tag-tiger">🐯 Cub → Tiger</span>
-            <h4>The Corporate Climber</h4>
-            <p class="story-before">Junior accountant, 22. Whispered when unsure. Froze completely on "What is your greatest weakness?"</p>
-            <p class="story-after">Completed a 90-second mock interview answer. Unprompted. Volume: conversational. First time she laughed mid-answer.</p>
-            <p class="story-time">Confidence: 3/10 → 6/10 in one session</p>
-          </div>
-          <div class="story-card reveal reveal-delay-4">
-            <span class="story-tag tag-tiger">🐯 Tiger</span>
-            <h4>The Negotiator</h4>
-            <p class="story-before">Sales manager, 28. Tiger level. Confident but had vocabulary gaps under pressure. Defaulted to Vietnamese fillers in high-stakes moments.</p>
-            <p class="story-after">Completed a 5-minute negotiation simulation with zero vocabulary prompts. First correct use of "walk away position" in context.</p>
-            <p class="story-time">Now: Tiger-to-Enterprise track. Three colleagues referred.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         OBI — AI TUTOR
-         ============================================ -->
-    <section class="section obi-section" id="obi" aria-labelledby="obi-heading">
-      <div class="container">
-        <div class="obi-grid">
-          <div class="obi-info reveal">
-            <div class="section-label">Meet OBI</div>
-            <h2 id="obi-heading">Your English teacher<br>that <span class="gradient-text">never sleeps</span></h2>
-            <p>OBI is not a chatbot. OBI is the teaching method — encoded into AI. It teaches the way Michael teaches, with the same four pillars, 24 hours a day.</p>
-            <p class="quote-line">"The app is programmed to teach my style without me being there."</p>
-
-            <div class="obi-features-list">
-              <div class="obi-feat">
-                <h4>🎯 Interest-driven</h4>
-                <p>Football, cooking, Roblox — OBI adapts to what matters to you.</p>
-              </div>
-              <div class="obi-feat">
-                <h4>🐯 Progress tracking</h4>
-                <p>Real behavioral markers, not inflated scores.</p>
-              </div>
-              <div class="obi-feat">
-                <h4>🔇 Stealth Correction</h4>
-                <p>Corrects naturally within conversation. Never feels like a test.</p>
-              </div>
-              <div class="obi-feat">
-                <h4>📊 Parent dashboard</h4>
-                <p>Transparent tracking of every conversation and milestone.</p>
-              </div>
-              <div class="obi-feat">
-                <h4>🧠 Remembers you</h4>
-                <p>Your vocabulary, mistakes, breakthroughs — every session picks up where you left off.</p>
-              </div>
-              <div class="obi-feat">
-                <h4>🌐 Free daily practice</h4>
-                <p>Available in your browser. No app download. The method runs 24/7.</p>
-              </div>
-            </div>
-
-            <a href="https://net-pet-ai.mrmichaelhobbs1234.workers.dev" class="btn btn-primary btn-lg">Try OBI Free →</a>
-          </div>
-
-          <div class="obi-preview reveal reveal-delay-2">
-            <div class="obi-chat-window">
-              <div class="chat-msg chat-user">
-                <span class="chat-label chat-label-user">You</span>
-                I want to order food but I'm nervous about my English...
-              </div>
-              <div class="chat-msg chat-ai">
-                <span class="chat-label chat-label-ai">OBI</span>
-                That's completely normal! Let's practice together. Imagine you just sat down at a restaurant. The waiter says "What can I get for you?" — what would you say?
-              </div>
-              <div class="chat-msg chat-user">
-                <span class="chat-label chat-label-user">You</span>
-                Umm... I want... a chicken?
-              </div>
-              <div class="chat-msg chat-ai">
-                <span class="chat-label chat-label-ai">OBI</span>
-                Perfect start! 🎯 You got the message across — that's what matters most. Now let's level it up: "I'd like the chicken, please." Same meaning, sounds more confident. Try it!
-              </div>
+          <div class="field-span">
+            <label>What are your hobbies? <span class="vi">(Sở thích của bạn — chọn tất cả)</span></label>
+            <div class="choice-row" role="group" aria-label="Hobbies">
+              <label><input type="checkbox" name="hobby" value="gaming"><span>Gaming</span></label>
+              <label><input type="checkbox" name="hobby" value="music"><span>Âm nhạc</span></label>
+              <label><input type="checkbox" name="hobby" value="sports"><span>Thể thao</span></label>
+              <label><input type="checkbox" name="hobby" value="drawing"><span>Vẽ</span></label>
+              <label><input type="checkbox" name="hobby" value="reading"><span>Đọc sách</span></label>
+              <label><input type="checkbox" name="hobby" value="cooking"><span>Nấu ăn</span></label>
+              <label><input type="checkbox" name="hobby" value="travel"><span>Du lịch</span></label>
+              <label><input type="checkbox" name="hobby" value="movies"><span>Phim</span></label>
+              <label><input type="checkbox" name="hobby" value="tiktok"><span>TikTok</span></label>
+              <label><input type="checkbox" name="hobby" value="dance"><span>Nhảy</span></label>
+              <label><input type="checkbox" name="hobby" value="pets"><span>Thú cưng</span></label>
+              <label><input type="checkbox" name="hobby" value="fashion"><span>Thời trang</span></label>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         PRICING
-         ============================================ -->
-    <section class="section section-alt" id="pricing" aria-labelledby="pricing-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-label">Pricing</div>
-          <h2 class="section-title" id="pricing-heading">Simple. Honest. <span class="gradient-text">No contracts.</span></h2>
-          <p class="section-subtitle">"I don't go below 600k an hour because I put a lot of extra work into my training." — We establish value before price. Always.</p>
-        </div>
-
-        <div class="pricing-grid">
-          <div class="pricing-card reveal reveal-delay-1">
-            <div class="tier-icon">🐭</div>
-            <h3>Mouse</h3>
-            <p class="tier-desc">Starting your journey</p>
-            <div class="price">Free eval</div>
-            <p class="price-unit">Written report in 24hrs</p>
-            <ul class="includes">
-              <li>Full assessment session</li>
-              <li>Written evaluation report</li>
-              <li>Personalized learning plan</li>
-              <li>Zero risk — no payment until you're ready</li>
-            </ul>
+          <div class="field-span">
+            <label for="otherHobbies">Other hobbies <span class="vi">(Sở thích khác)</span></label>
+            <input type="text" id="otherHobbies" autocomplete="off" placeholder="…">
           </div>
-          <div class="pricing-card featured reveal reveal-delay-2">
-            <div class="tier-icon">🐯</div>
-            <h3>Tiger Track</h3>
-            <p class="tier-desc">Live + AI daily practice</p>
-            <div class="price">900k <span class="price-unit">VND/week</span></div>
-            <p class="price-unit">1x live session + OBI daily</p>
-            <ul class="includes">
-              <li>1 live session per week with Michael</li>
-              <li>Unlimited OBI practice daily</li>
-              <li>Parent dashboard access</li>
-              <li>Progress reports</li>
-              <li>Flexible scheduling</li>
-            </ul>
+          <div class="field-span">
+            <label for="family">Tell us about your family <span class="vi">(Kể về gia đình — bao nhiêu người? Anh chị em? Thú cưng?)</span></label>
+            <textarea id="family" placeholder="Gia đình tôi có… người. / My family has… people."></textarea>
           </div>
-          <div class="pricing-card reveal reveal-delay-3">
-            <div class="tier-icon">🦁</div>
-            <h3>Enterprise</h3>
-            <p class="tier-desc">Corporate &amp; intensive</p>
-            <div class="price">Custom</div>
-            <p class="price-unit">2x+ live sessions/week</p>
-            <ul class="includes">
-              <li>Multiple live sessions per week</li>
-              <li>Business English &amp; negotiation</li>
-              <li>Industry-specific vocabulary</li>
-              <li>Team training available</li>
-              <li>OBI corporate dashboard</li>
-            </ul>
+          <div class="field-span">
+            <label>What is your biggest challenge with English? <span class="vi">(Khó khăn lớn nhất với tiếng Anh?)</span></label>
+            <div class="choice-row" role="group" aria-label="Challenges">
+              <label><input type="checkbox" name="challenge" value="speaking"><span>Nói</span></label>
+              <label><input type="checkbox" name="challenge" value="listening"><span>Nghe</span></label>
+              <label><input type="checkbox" name="challenge" value="reading"><span>Đọc</span></label>
+              <label><input type="checkbox" name="challenge" value="writing"><span>Viết</span></label>
+              <label><input type="checkbox" name="challenge" value="pronunciation"><span>Phát âm</span></label>
+              <label><input type="checkbox" name="challenge" value="grammar"><span>Ngữ pháp</span></label>
+              <label><input type="checkbox" name="challenge" value="vocabulary"><span>Từ vựng</span></label>
+              <label><input type="checkbox" name="challenge" value="confidence"><span>Tự tin</span></label>
+            </div>
           </div>
-        </div>
-        <p class="pricing-note">"My goal is to make it so you don't need me after 1 year." — No center would say this. That's the difference.</p>
-      </div>
-    </section>
-
-    <!-- ============================================
-         FAQ
-         ============================================ -->
-    <section class="section" id="faq" aria-labelledby="faq-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <div class="section-label">Questions</div>
-          <h2 class="section-title" id="faq-heading">Frequently asked <span class="gradient-text">questions</span></h2>
-        </div>
-
-        <div class="faq-list reveal">
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              What level of English do I need to start?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">Any level. We literally start from "I'm too scared to say hello." The Mouse-to-Tiger method is designed to meet you exactly where you are — even if that's total silence. Your first session is a free evaluation so we understand your starting point.</div>
+          <div class="field-span">
+            <label for="whyEnglish">Why do you want to learn English? <span class="vi">(Tại sao bạn muốn học tiếng Anh?)</span></label>
+            <textarea id="whyEnglish" placeholder="Tôi muốn… / I want to…"></textarea>
           </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              How is OBI different from ChatGPT or other AI tools?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">OBI isn't a general chatbot. It's specifically trained on the Michael Method — the same four pillars used in our live classrooms. It uses stealth correction, emotional translation, and adaptive difficulty. It remembers your vocabulary, your mistakes, and your breakthroughs between sessions.</div>
+          <div class="field-span">
+            <label for="favorites">What do you enjoy? Movies, music, food, channels… <span class="vi">(Bạn thích gì? Phim, nhạc, kênh YouTube…)</span></label>
+            <textarea id="favorites" placeholder="Tôi thích… / I like…"></textarea>
           </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Can I practice with OBI in Vietnamese?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">Yes! OBI understands Vietnamese and can explain concepts in both languages. The goal is to gradually shift you into English naturally — never by force. Start in Vietnamese if you need to. OBI will guide the transition.</div>
+          <div class="field">
+            <label for="dreamJob">Dream job <span class="vi">(Công việc mơ ước)</span></label>
+            <input type="text" id="dreamJob" autocomplete="organization-title" placeholder="I want to be… / Tôi muốn trở thành…">
           </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              What happens in the free evaluation?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">A relaxed conversation (not a test) where Michael evaluates your current English level across speaking, listening, vocabulary, and confidence. You'll receive a written report within 24 hours with a personalized learning plan. Zero pressure, zero obligation.</div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Do you teach children or adults?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">Both. The method adapts to age and context. We've worked with teenagers who were forced to enroll by parents, young professionals preparing for job interviews, and mothers who wanted to help their children with homework. The core principle is the same: confidence before correction.</div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" aria-expanded="false">
-              Can I cancel anytime?
-              <span class="faq-icon">+</span>
-            </button>
-            <div class="faq-answer">Absolutely. No contracts, no lock-in periods, no cancellation fees. If you stop learning, we stop charging. We believe if you're not seeing progress, that's on us — not on your wallet.</div>
+          <div class="field">
+            <label for="engUse">Do you use English at school or work? <span class="vi">(Bạn có dùng tiếng Anh không? Như thế nào?)</span></label>
+            <textarea id="engUse" placeholder="Yes / No. I use English to…"></textarea>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============================================
-         WAITLIST CTA
-         ============================================ -->
-    <section class="section cta-section" id="start" aria-labelledby="cta-heading">
-      <div class="container">
-        <h2 id="cta-heading" class="reveal">Ready to find your <span class="gradient-text">Tiger voice</span>?</h2>
-        <p class="reveal reveal-delay-1">Join the waitlist for early access to OBI and a free evaluation session. We'll start where you are — not where a textbook says you should be.</p>
+    <section class="shell quote-panel" aria-hidden="true">
+      <strong>Brand line</strong>
+      <p>"Chúng tôi không bán tiếng Anh. Chúng tôi bán Quyền Năng Tự Tin."</p>
+      <p class="vi">"We don't sell English. We sell the Power of Confidence."</p>
+    </section>
 
-        <div class="cta-buttons reveal reveal-delay-2" style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 20px;">
-          <a href="https://net-pet-ai.mrmichaelhobbs1234.workers.dev" class="btn btn-gold btn-lg" target="_blank">Start Learning Now →</a>
-          <a href="#method" class="btn btn-secondary btn-lg">Learn the Method</a>
-        </div>
-        
-        <form class="waitlist-form reveal reveal-delay-3" id="waitlist-form" onsubmit="return submitWaitlist(event)">
-          <input type="email" id="waitlist-email" placeholder="Enter your email for updates" required aria-label="Email address">
-          <button type="submit">Join Waitlist →</button>
-        </form>
-        <div class="waitlist-success" id="waitlist-success">🐯 You're on the list! We'll be in touch soon.</div>
-        <p class="waitlist-note reveal reveal-delay-3">Free evaluation included. No payment until you're ready. Cancel anytime.</p>
+    <section class="shell section-shell panel form-panel" id="section2" aria-label="Part 2: Jolly Phonics">
+      <div class="form-banner" style="--banner-image:url('../dossier/tiger-dossier/slide-02.webp');">
+        <span class="section-step">Part 2</span>
+        <h2 class="section-title">Jolly Phonics</h2>
+        <p class="section-copy">42 core sounds across seven groups. Record each group out loud so Michael can assess pronunciation accuracy and phonemic awareness directly.</p>
+      </div>
+      <div class="form-content">
+        <p class="helper">Read each sound clearly. Press record for each group and say the sounds aloud.</p>
+        <p class="helper vi">Đọc rõ từng âm. Nhấn ghi âm cho mỗi nhóm và nói to các âm.</p>
+        <div id="phonicsGroups"></div>
       </div>
     </section>
-  </main>
 
-  <!-- ============================================
-       FOOTER
-       ============================================ -->
-  <footer role="contentinfo">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="/" class="nav-logo" style="font-size:1.1rem;">Natural English<span style="color:var(--gold)">.</span></a>
-          <p>AI-powered English training built on real methodology. From mouse to tiger — learn naturally, speak confidently.</p>
+    <section class="shell section-shell panel form-panel" id="section3" aria-label="Part 3: Reading">
+      <div class="form-banner" style="--banner-image:url('../dossier/tiger-dossier/slide-04.webp');">
+        <span class="section-step">Part 3</span>
+        <h2 class="section-title">Reading</h2>
+        <p class="section-copy">Read each passage aloud, record your voice, then answer the comprehension questions in writing.</p>
+      </div>
+      <div class="form-content reading-stack">
+        <p class="helper vi">Đọc to đoạn văn và ghi âm. Sau đó trả lời câu hỏi. / Read the passages aloud and record. Then answer the questions.</p>
+        <div>
+          <h3>Passage 1 <span class="vi">(Đọc to / Read aloud)</span></h3>
+          <div class="passage">The cat sat on the mat. It is a big cat. The cat can run and jump. I like the cat.</div>
+          <div id="readRec1"></div>
         </div>
-        <div class="footer-col">
-          <h4>Product</h4>
-          <a href="#obi">OBI AI Tutor</a>
-          <a href="#method">Methodology</a>
-          <a href="#pricing">Pricing</a>
+        <div>
+          <h3>Passage 2 <span class="vi">(Đọc to / Read aloud)</span></h3>
+          <div class="passage">My name is Lan. I am ten years old. I go to school every day. My best friend is Minh. We like to play together after school.</div>
+          <div id="readRec2"></div>
         </div>
-        <div class="footer-col">
-          <h4>Company</h4>
-          <a href="#stories">Results</a>
-          <a href="#faq">FAQ</a>
-          <a href="mailto:hobbs@naturalenglishtraining.com">Contact</a>
+        <div>
+          <h3>Passage 3 <span class="vi">(Đọc to / Read aloud)</span></h3>
+          <div class="passage">Today is a sunny day. The birds are singing in the trees. I can see a dog in the park. The dog is brown and white. It is running very fast.</div>
+          <div id="readRec3"></div>
         </div>
-        <div class="footer-col">
-          <h4>Get Started</h4>
-          <a href="#start">Join Waitlist</a>
-          <a href="assessment.html">Take Assessment</a>
-          <a href="https://net-pet-ai.mrmichaelhobbs1234.workers.dev">Login / Practice</a>
+        <div class="field-grid">
+          <div class="field">
+            <label for="comp1">1. What colour is the dog in Passage 3? <span class="vi">(Con chó màu gì?)</span></label>
+            <input type="text" id="comp1" autocomplete="off" placeholder="The dog is…">
+          </div>
+          <div class="field">
+            <label for="comp2">2. How old is Lan in Passage 2? <span class="vi">(Lan bao nhiêu tuổi?)</span></label>
+            <input type="text" id="comp2" autocomplete="off" placeholder="Lan is…">
+          </div>
+          <div class="field">
+            <label for="comp3">3. What can the cat do in Passage 1? <span class="vi">(Con mèo có thể làm gì?)</span></label>
+            <input type="text" id="comp3" autocomplete="off" placeholder="The cat can…">
+          </div>
+          <div class="field">
+            <label for="comp4">4. Who is Lan's best friend? <span class="vi">(Bạn thân của Lan là ai?)</span></label>
+            <input type="text" id="comp4" autocomplete="off" placeholder="Lan's best friend is…">
+          </div>
+          <div class="field-span">
+            <label for="comp5">5. Where is the dog? <span class="vi">(Con chó ở đâu?)</span></label>
+            <input type="text" id="comp5" autocomplete="off" placeholder="The dog is in…">
+          </div>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>© 2026 Natural English Training. Built with ❤️ in Ho Chi Minh City, Vietnam.</p>
+    </section>
+
+    <section class="shell quote-panel" aria-hidden="true">
+      <strong>Operating principle</strong>
+      <p>"Lớn tiếng và sai &gt; Im lặng và đúng."</p>
+      <p class="vi">"Loud and wrong beats silent and correct."</p>
+    </section>
+
+    <section class="shell section-shell panel form-panel" id="section4" aria-label="Part 4: Writing">
+      <div class="form-banner" style="--banner-image:url('../dossier/tiger-dossier/slide-05.webp');">
+        <span class="section-step">Part 4</span>
+        <h2 class="section-title">Writing</h2>
+        <p class="section-copy">Write as much as you can. Mistakes are fine — authentic language matters more than perfection.</p>
+      </div>
+      <div class="form-content">
+        <p class="helper vi">Viết bằng tiếng Anh. Không sao nếu bạn mắc lỗi — hãy cố gắng hết sức. Bạn có thể viết tiếng Việt nếu không biết từ tiếng Anh.</p>
+        <div class="field-grid">
+          <div class="field-span">
+            <label for="write1">1. Write 3–5 sentences about yourself. <span class="vi">(Viết 3–5 câu giới thiệu bản thân.)</span></label>
+            <textarea id="write1" placeholder="My name is… I am… years old. I like…"></textarea>
+          </div>
+          <div class="field-span">
+            <label for="write2">2. Describe your family. <span class="vi">(Mô tả gia đình bạn.)</span></label>
+            <textarea id="write2" placeholder="My family has… My mother is… My father…"></textarea>
+          </div>
+          <div class="field-span">
+            <label for="write3">3. What did you do yesterday? <span class="vi">(Hôm qua bạn đã làm gì?)</span></label>
+            <textarea id="write3" placeholder="Yesterday I…"></textarea>
+          </div>
+          <div class="field-span">
+            <label for="write4">4. What do you want to learn in English? <span class="vi">(Bạn muốn học gì bằng tiếng Anh?)</span></label>
+            <textarea id="write4" placeholder="I want to learn…"></textarea>
+          </div>
+          <div class="field-span">
+            <label for="write5">5. Describe your home or bedroom. <span class="vi">(Mô tả nhà hoặc phòng của bạn.)</span></label>
+            <textarea id="write5" placeholder="My house is… My room has…"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell section-shell panel form-panel" id="section5" aria-label="Part 5: Free Speaking">
+      <div class="form-banner" style="--banner-image:url('../brand/NET-LION-VOICE-4.png');">
+        <span class="section-step">Part 5</span>
+        <h2 class="section-title">Free Speaking</h2>
+        <p class="section-copy">Speak for 30–60 seconds about anything you want. Confidence matters more than perfection.</p>
+      </div>
+      <div class="form-content">
+        <p class="helper">Record yourself speaking freely for 30–60 seconds. Any topic, any style — just speak naturally.</p>
+        <p class="helper vi">Ghi âm nói tự do 30–60 giây về bất cứ điều gì bạn muốn. Hãy nói tự nhiên.</p>
+        <div class="pill-row">
+          <span class="pill">Introduce yourself</span>
+          <span class="pill">Talk about your family</span>
+          <span class="pill">Describe your day</span>
+          <span class="pill">Share a hobby</span>
+        </div>
+        <div id="freeRec"></div>
+      </div>
+    </section>
+
+    <section class="shell submit-shell" id="submission" aria-label="Submit assessment">
+      <div class="pill-row" style="justify-content:center; margin-bottom: 14px;">
+        <span class="pill">Submission pack</span>
+        <span class="pill">24-hour follow-up</span>
+        <span class="pill">Free trial class</span>
+      </div>
+      <h2>Complete the Assessment</h2>
+      <p>Thank you for finishing the Tiger Assessment. Download the submission pack below and send it to NET. Michael will review your answers personally and contact you within 24 hours to discuss the results and arrange your free class.</p>
+      <p class="vi">Cảm ơn bạn đã hoàn thành bài đánh giá. Tải submission pack và gửi cho NET. Michael sẽ xem xét câu trả lời và liên hệ trong 24 giờ để hẹn buổi học thử miễn phí.</p>
+      <div class="next-steps" style="margin-top: 24px;">
+        <article class="step-card">
+          <strong>Step 1</strong>
+          <h3>Download the pack</h3>
+          <p>Grab the full JSON data file with your answers and metadata from this session.</p>
+        </article>
+        <article class="step-card">
+          <strong>Step 2</strong>
+          <h3>Send to Michael</h3>
+          <p>WhatsApp or email the file to NET. Include any audio recordings from your device if you made them.</p>
+        </article>
+        <article class="step-card">
+          <strong>Step 3</strong>
+          <h3>Hear back in 24 hours</h3>
+          <p>Michael follows up with his assessment, a personalised plan, and an invitation to the free trial class.</p>
+        </article>
+      </div>
+      <button class="submit-button" id="downloadResultsBtn" type="button">Download Submission Pack</button>
+      <div id="submissionRefPanel" style="display:none; margin-top:14px; padding:12px; border:1px solid rgba(168,85,247,0.35); border-radius:10px; background:rgba(168,85,247,0.08);">
+        <p style="margin:0; font-size:0.85rem; color:var(--muted);">Submission Reference</p>
+        <p id="submissionRefValue" style="margin:4px 0 0; font-weight:700; letter-spacing:0.6px; color:var(--purple);">NET-REF-PENDING</p>
+      </div>
+      <p class="vi" style="margin-top: 20px;">NET sẽ liên hệ trong 24 giờ để trao đổi kết quả và hẹn buổi học thử miễn phí.</p>
+      <p style="margin-top: 10px; color: var(--muted); font-size: 0.95rem;">
+        <a href="mailto:hobbs@naturalenglishtraining.com" style="color: var(--purple); text-decoration: none;">hobbs@naturalenglishtraining.com</a>
+      </p>
+    </section>
+
+    <footer class="shell footer-shell">
+      <div class="footer-panel">
+        <h2 class="footer-title">Natural English Training</h2>
+        <p>From Mouse to Tiger. Assessment first. Confidence first. Human follow-up first.</p>
         <div class="footer-links">
+          <a href="index.html" aria-current="page">Assessment</a>
+          <a href="about.html">About Michael</a>
+          <a href="about.html#netpet">NET-PET-AI</a>
           <a href="mailto:hobbs@naturalenglishtraining.com">hobbs@naturalenglishtraining.com</a>
         </div>
       </div>
-      <p class="footer-quote-text">"Every word a student speaks in English that they were afraid to speak before — that is the return on this investment."</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- OBI Agent Widget -->
+  <div class="obi-widget" id="obiWidget" role="complementary" aria-label="OBI Assessment Agent">
+    <div class="obi-panel" id="obiPanel" aria-live="polite" aria-label="OBI agent conversation">
+      <div class="obi-header">
+        <div class="obi-avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 2a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4z"/>
+          </svg>
+        </div>
+        <div class="obi-header-text">
+          <div class="obi-name">OBI · NET Agent</div>
+          <div class="obi-status">Online</div>
+        </div>
+      </div>
+
+      <div class="obi-messages" id="obiMessages">
+        <div class="obi-msg agent">
+          <div class="obi-bubble">
+            Hi! I'm OBI — your NET assessment guide. I can help you understand the sections, answer questions in English or Vietnamese, and make sure your submission is complete. 👋
+          </div>
+          <div class="obi-timestamp">Now</div>
+        </div>
+        <div class="obi-msg agent">
+          <div class="obi-bubble">
+            Xin chào! OBI ở đây để hỗ trợ bạn hoàn thành bài đánh giá. Bạn cần giúp gì không?
+          </div>
+          <div class="obi-timestamp">Now</div>
+        </div>
+      </div>
+
+      <div class="obi-quick-replies" id="obiChips">
+        <button class="obi-chip" type="button" data-reply="How does the assessment work?">How it works</button>
+        <button class="obi-chip" type="button" data-reply="What do I record?">Recording help</button>
+        <button class="obi-chip" type="button" data-reply="How do I submit my answers?">Submit pack</button>
+      </div>
+
+      <div class="obi-input-row">
+        <input
+          class="obi-input"
+          id="obiInput"
+          type="text"
+          placeholder="Ask OBI anything…"
+          aria-label="Message OBI"
+          autocomplete="off"
+          maxlength="300"
+        >
+        <button class="obi-send" id="obiSend" type="button" aria-label="Send message">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </div>
     </div>
-  </footer>
 
-  <!-- Back to top -->
-  <a href="#" class="back-to-top" id="backToTop" aria-label="Back to top">↑</a>
+    <button
+      class="obi-toggle"
+      id="obiToggle"
+      type="button"
+      aria-controls="obiPanel"
+      aria-expanded="false"
+      aria-label="Open OBI agent"
+    >
+      <span class="obi-badge" id="obiBadge" hidden aria-label="unread messages">1</span>
+      <svg class="obi-icon-open" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/>
+      </svg>
+      <svg class="obi-icon-close" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+      </svg>
+    </button>
+  </div>
 
-  <!-- OBI Chat Widget -->
-  <script src="/js/obi-widget.js"></script>
-
-  <!-- Site JavaScript -->
-  <script>
-    (function() {
-      'use strict';
-
-      // === SCROLL PROGRESS BAR ===
-      const progressBar = document.getElementById('scrollProgress');
-      function updateScrollProgress() {
-        const scrollTop = window.scrollY;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-        progressBar.style.width = progress + '%';
-      }
-
-      // === NAV SCROLL BEHAVIOR ===
-      const nav = document.getElementById('navbar');
-      function updateNav() {
-        nav.classList.toggle('scrolled', window.scrollY > 50);
-      }
-
-      // === BACK TO TOP ===
-      const backToTop = document.getElementById('backToTop');
-      function updateBackToTop() {
-        backToTop.classList.toggle('visible', window.scrollY > 600);
-      }
-
-      // Combined scroll handler (single rAF)
-      let ticking = false;
-      window.addEventListener('scroll', function() {
-        if (!ticking) {
-          requestAnimationFrame(function() {
-            updateScrollProgress();
-            updateNav();
-            updateBackToTop();
-            ticking = false;
-          });
-          ticking = true;
-        }
-      }, { passive: true });
-
-      // === MOBILE MENU ===
-      const menuBtn = document.getElementById('menuBtn');
-      const menuClose = document.getElementById('menuClose');
-      const navMobile = document.getElementById('navMobile');
-
-      menuBtn.addEventListener('click', function() {
-        navMobile.classList.add('active');
-        menuBtn.setAttribute('aria-expanded', 'true');
-        document.body.style.overflow = 'hidden';
-      });
-
-      function closeMenu() {
-        navMobile.classList.remove('active');
-        menuBtn.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
-      }
-
-      menuClose.addEventListener('click', closeMenu);
-      navMobile.querySelectorAll('a').forEach(function(a) {
-        a.addEventListener('click', closeMenu);
-      });
-
-      // === SCROLL REVEAL (Intersection Observer) ===
-      var revealObserver = new IntersectionObserver(function(entries) {
-        entries.forEach(function(entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible');
-          }
-        });
-      }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-      document.querySelectorAll('.reveal').forEach(function(el) {
-        revealObserver.observe(el);
-      });
-
-      // === FAQ ACCORDION ===
-      document.querySelectorAll('.faq-question').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          var item = this.parentElement;
-          var isActive = item.classList.contains('active');
-          var expanded = !isActive;
-
-          // Close all others
-          document.querySelectorAll('.faq-item.active').forEach(function(other) {
-            other.classList.remove('active');
-            other.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
-          });
-
-          // Toggle current
-          if (!isActive) {
-            item.classList.add('active');
-          }
-          this.setAttribute('aria-expanded', String(expanded));
-        });
-      });
-
-      // === COUNTER ANIMATION ===
-      var countersAnimated = false;
-      var counterObserver = new IntersectionObserver(function(entries) {
-        entries.forEach(function(entry) {
-          if (entry.isIntersecting && !countersAnimated) {
-            countersAnimated = true;
-            animateCounters();
-          }
-        });
-      }, { threshold: 0.3 });
-
-      var statsBar = document.querySelector('.stats-bar');
-      if (statsBar) counterObserver.observe(statsBar);
-
-      function animateCounters() {
-        document.querySelectorAll('.stat-item h3 .accent').forEach(function(el) {
-          var text = el.textContent;
-          var match = text.match(/^(\d+)/);
-          if (match) {
-            var target = parseInt(match[1]);
-            var suffix = text.replace(match[1], '');
-            var current = 0;
-            var step = Math.max(1, Math.floor(target / 40));
-            var interval = setInterval(function() {
-              current += step;
-              if (current >= target) {
-                current = target;
-                clearInterval(interval);
-              }
-              el.textContent = current + suffix;
-            }, 30);
-          }
-        });
-      }
-
-    })();
-
-    // === WAITLIST FORM (kept from original) ===
-    async function submitWaitlist(e) {
-      e.preventDefault();
-      var email = document.getElementById('waitlist-email').value.trim();
-      var successEl = document.getElementById('waitlist-success');
-      var form = document.getElementById('waitlist-form');
-
-      try {
-        var res = await fetch('https://net-obi-api.naturalenglishtraining.com/api/waitlist', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: email, source: 'website' })
-        });
-
-        if (!res.ok) throw new Error('Server error');
-        var data = await res.json();
-
-        if (data.success) {
-          form.style.display = 'none';
-          successEl.style.display = 'block';
-        } else {
-          throw new Error(data.error || 'Something went wrong');
-        }
-      } catch(err) {
-        window.location.href = 'mailto:hobbs@naturalenglishtraining.com?subject=Waitlist%20Signup&body=Hi!%20I%27d%20like%20to%20join%20the%20OBI%20waitlist.%20My%20email%20is%20' + encodeURIComponent(email);
-      }
-      return false;
-    }
-  </script>
+  <script src="assets/js/assessment.js" defer></script>
+  <script src="assets/js/obi-widget.js" defer></script>
 </body>
 </html>
