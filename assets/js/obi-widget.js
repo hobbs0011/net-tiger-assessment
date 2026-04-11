@@ -12,6 +12,9 @@
   const RANDOM_TYPING_VARIANCE_MS = 400;
   const MESSAGE_STAGGER_DELAY_MS = 600;
 
+  /* ── Input guardrail ── */
+  const MAX_INPUT_LENGTH = 500;
+
   /* ── Knowledge base ── */
   const responses = {
     'how does the assessment work': [
@@ -223,6 +226,11 @@
   function sendMessage(text) {
     const trimmed = text.trim();
     if (!trimmed) return;
+
+    if (trimmed.length > MAX_INPUT_LENGTH) {
+      appendMessage(`Please keep messages under ${MAX_INPUT_LENGTH} characters.`, 'agent');
+      return;
+    }
 
     input.value = '';
     appendMessage(trimmed, 'user');
