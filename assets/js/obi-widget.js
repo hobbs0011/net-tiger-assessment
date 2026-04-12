@@ -63,6 +63,30 @@
     ],
     'come on': [
       "It seems like you're feeling frustrated. How can I assist you further? If you need help with a specific task or issue, please let me know!"
+    ],
+    'notes checker': [
+      'The Notes Checker uses Google Gemini Vision to read handwritten student notes. Upload a photo and select a subject focus, then click "Check Notes".',
+      'You need a free Gemini API key from aistudio.google.com/apikey — it is saved locally and never sent to NET servers.'
+    ],
+    'roster': [
+      'Use the Roster tab to add or remove students. Type a name and click "Add" to build your class list.',
+      'Roster data is stored in your browser — no account required.'
+    ],
+    'classroom': [
+      'The Classroom Manager has three main tools: Notes Checker (AI-powered handwriting review), Session Log (track class events), and Roster (manage student names).',
+      'Switch between tabs using the nav at the top of the page.'
+    ],
+    'session log': [
+      'The Session Log tab lets you record class events such as attendance, feedback given, and submission status.',
+      'Events are stored locally in your browser and can be exported as a JSON log.'
+    ],
+    'api key': [
+      'The Gemini API key is required only for the Notes Checker. Get a free key at aistudio.google.com/apikey.',
+      'Paste your key into the field at the top of the Notes Checker tab and click "Save Key". It is stored locally on your device.'
+    ],
+    'teacher': [
+      'OBI is here to help you use the Classroom Manager. Ask about notes checking, roster management, session logging, or the Gemini API key.',
+      'For student-facing help, direct students to the main Tiger Assessment page.'
     ]
   };
 
