@@ -60,6 +60,9 @@
     ],
     'hello': [
       'Hello! Great to meet you. Ready to start the Tiger Assessment? Ask me anything or choose a quick reply below. 🌟'
+    ],
+    'come on': [
+      "It seems like you're feeling frustrated. How can I assist you further? If you need help with a specific task or issue, please let me know!"
     ]
   };
 
